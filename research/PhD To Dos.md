@@ -28,6 +28,7 @@ Ask about uncertainties, look at coordinates of the plots
 - [x] Git befülllen 
 - [ ] Git SBT plannen 
 - [ ] Do the tutorial on aegir  https://indico.cern.ch/event/1730912/sessions/687277/#20261021 
+- [x] Stundenabrechnung für die letzten zwei Monate machen
 - [ ] Fellow SHiP at CERN after phd? 
 - [x] How big is the fraction of secondary photons detected by the sipm 
 - [ ] How does the theoretical tickness compare to the real one
@@ -36,11 +37,13 @@ Ask about uncertainties, look at coordinates of the plots
 - [ ] Notausschalter 
 	- [ ] Kameras
 - [ ] Webinterface
+- [ ] Git für SHiP outreach
+	- [ ] Readmes auf Gitlab Erklärungen zu den Bildern
+- [x] Reisekostenabrechnung Kollaborationsmeeting
 - [ ] Welche pipette könnten wir verwenden?
 - [ ] Fluorescence der Farbe regelmäßig testen?
-- [ ] Abstract DPG Tagung bis 15.März
+- [ ] Abstract DPG Tagung bis 15.Dezember
 - [x] Target links in den Abbildung 
-- [ ] Readmes auf Gitlab Erklärungen zu den Bildern
 - [x] Messung mit der LED Intensität über die Amplitude der Photomultiplier
 - [ ] Liste mit Sachen die fehlen/Folie anbringen
 - [x] Ratio entfernen / wieder ersetzen - SiPMin_in vielleicht in Ref_in umbenennen und Trans_in
