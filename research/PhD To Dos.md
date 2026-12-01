@@ -37,6 +37,8 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] Kameras
 - [ ] Webinterface
 - [ ] Welche pipette könnten wir verwenden?
+- [ ] Fluorescenc der Farbe regelmäßig testen
+- [ ] 
 - [x] Target links in den Abbildung 
 - [ ] Readmes auf Gitlab Erklärungen zu den Bildern
 - [x] Messung mit der LED Intensität über die Amplitude der Photomultiplier
