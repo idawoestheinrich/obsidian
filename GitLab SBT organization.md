@@ -1,4 +1,4 @@
-- mkdocs
+- mkdocs? Twiki is very slow
 - make the group easier to navigate 
 - clear access and contribution rules
 - **GitLab as the project and knowledge-management platform, and CERN storage (EON/EOS) as the place for actual experimental data and large files**
@@ -10,7 +10,7 @@
 5. **Migration:** Should we actively encourage existing SBT-related code bases to move into the group?
 6. **Infrastructure:** Mattermost?
 
-- Twiki ist langsam
+
 ## Agree on the scope and access policy: 
 1. **GitLab:** code, documentation, procedures, configuration files, analysis scripts and metadata.
 2. **EOS:** raw data, reconstructed data, simulation outputs, measurement files and large datasets.

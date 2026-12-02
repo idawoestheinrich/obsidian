@@ -37,6 +37,8 @@ Ask about uncertainties, look at coordinates of the plots
 - [ ] Notausschalter 
 	- [ ] Kameras
 - [ ] Webinterface
+- [ ] Digitalisierung 
+- [ ] 
 - [ ] Maik nach der Aufbewahrungsplatte fragen
 - [ ] Git für SHiP outreach
 	- [ ] Readmes auf Gitlab Erklärungen zu den Bildern
