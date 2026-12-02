@@ -21,11 +21,12 @@
 - collaboration - (main branch unprotected?)
 	- collaboration_meetings 
 	- documentation
-
+	...
 - software 
 	- simulation
 	- testbeam analysis
-	
+	- FairShiP analysis
+	...
 
 - detector_development
 	- mechanics
@@ -36,15 +37,16 @@
 		- quality control 
 	- liquid_scintillator
 	- reflectivity
-	  
+	...
 — testing-and-commissioning	
 	- cosmics_setup
 	- testbeams
 	  	- eurolabs
-	  
+	...  
 - papers-and-conferences  - (main branch unprotected?)
 	- annual report
-	- talks  	  
+	- talks  	
+	...	    
 ```
 
 
