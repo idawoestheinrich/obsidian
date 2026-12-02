@@ -2,7 +2,7 @@
 - make the group easier to navigate 
 - clear access and contribution rules
 - **GitLab as the project and knowledge-management platform, and CERN storage (EON/EOS) as the place for actual experimental data and large files**
-- 
+
 1. **Scope:** SBT GitLab group as the central place for SBT-related software, documentation and technical work?
 2. **Structure:** Organizing repositories by working area?
 3. **Access:** Should all SHiP members retain read access to all repositories?
