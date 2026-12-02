@@ -37,9 +37,11 @@ Ask about uncertainties, look at coordinates of the plots
 - [ ] Notausschalter 
 	- [ ] Kameras
 - [ ] Webinterface
-- [ ] Digitalisierung 
-- [ ] 
-- [ ] Maik nach der Aufbewahrungsplatte fragen
+- [ ] Digitalisierung in Aegir - https://indico.cern.ch/event/1754218/contributions/7381989/attachments/3387006/6084267/SHiPReco_CM_261123.pdf
+	- [ ] Vorläufige Dummy für die WOM Antwort - beide WOMs sehen genau das selber -
+	- [ ] Jeder WOM hat 8 Kanäle
+	- [ ] Mark mal fragen was er braucht - files - Magnus Dominik einladen 
+- [x] Maik nach der Aufbewahrungsplatte fragen
 - [ ] Git für SHiP outreach
 	- [ ] Readmes auf Gitlab Erklärungen zu den Bildern
 - [x] Reisekostenabrechnung Kollaborationsmeeting
