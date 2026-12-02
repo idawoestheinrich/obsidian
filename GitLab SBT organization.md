@@ -42,7 +42,7 @@
 	- testbeams
 	  	- eurolabs
 	  
-- papers-and-talks  - (main branch unprotected?)
+- papers-and-conferences  - (main branch unprotected?)
 	- annual report
 	- talks  	  
 ```
