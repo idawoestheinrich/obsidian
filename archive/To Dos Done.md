@@ -1,7 +1,86 @@
 
 
-### Notes
+### Till December 2027
 
+- Bescheid sagen, dass man im Chemielabor arbeitet
+- [x] Git befülllen 
+- [ ] Git SBT plannen 
+- [ ] Do the tutorial on aegir  https://indico.cern.ch/event/1730912/sessions/687277/#20261021 
+- [x] Stundenabrechnung für die letzten zwei Monate machen
+- Fellow SHiP at CERN after phd? 
+- [x] How big is the fraction of secondary photons detected by the sipm 
+- [ ] How does the theoretical tickness compare to the real one
+- [x] Heiko nach Termin für die Besprechung des Zwischenstands fragen
+- [ ] Design a Quality Control for glued WOMs?
+- [ ] Notausschalter 
+	- [ ] Kameras
+- [ ] Webinterface
+- [ ] Digitalisierung in Aegir - https://indico.cern.ch/event/1754218/contributions/7381989/attachments/3387006/6084267/SHiPReco_CM_261123.pdf
+	- [ ] Vorläufige Dummy für die WOM Antwort - beide WOMs sehen genau das selber -
+	- [ ] Jeder WOM hat 8 Kanäle
+	- [ ] Mark mal fragen was er braucht - files - Magnus Dominik einladen 
+- [x] Maik nach der Aufbewahrungsplatte fragen
+- [ ] Git für SHiP outreach
+	- [ ] Readmes auf Gitlab Erklärungen zu den Bildern
+- [x] Reisekostenabrechnung Kollaborationsmeeting
+- [ ] Welche pipette könnten wir verwenden?
+- [ ] Fluorescence der Farbe regelmäßig testen?
+- [ ] Abstract DPG Tagung bis 15.Dezember 
+- [x] Target links in den Abbildung 
+- [x] Messung mit der LED Intensität über die Amplitude der Photomultiplier
+- [ ] Liste mit Sachen die fehlen/Folie anbringen
+- [x] Ratio entfernen / wieder ersetzen - SiPMin_in vielleicht in Ref_in umbenennen und Trans_in
+- [x] Thickness of the dye on the y- axis - Heiko Schicken
+- [ ] Video Skript Schreiben und wegschicken
+- [ ] CERN workshop material hochladen im wiki
+	- [ ] CERN Workshop 7.-9. Klasse Europaproject - Girls Day
+		- Fokus auf CERN als Europaproject 
+		- 90-120 min workshop / neue seite anlegen
+		- Dann Carmen Richter schreiben
+- [x] Upload Timons Rechnungen 
+- [x] Check if the transmission is saturated - Probably yes
+	- [x] Find a solution/Tape? Frischhalte folie 
+	- [x] A bit of optical paper towel
+- [x] For the November Collaboration Meeting
+	- [x] Funding
+	- [x] Reisekostenantrag
+	- [x] Booking 
+	- [x] Prepare Talks
+		- [x] Quality Control
+		- [x] Outreach
+- [x] Redo the analysis of Julians measurements
+	- [ ] Perform measurements with Glycerol and without Glycerol
+- [ ] Think of a better way to do documentation!
+	- [ ] Powerpoint presentations or PDFs!
+	- [ ] Set deadlines 
+- [x] CAD files für Dip Coating? 
+- [x] Masterclass Training schreiben Termine- 
+- [ ] Look for a better Chair for Home Office - Maybe a Camera
+- [x] Mit Hannes über die Edge Scans sprechen [link](https://docs.google.com/spreadsheets/d/14WBc94nIWAsXT4Mvu4Kdt2nMca36CPRMcNudUHGi6Gg/edit?pli=1&gid=1182448093#gid=1182448093) Zeile 183 ff
+- [x] Bestellung für den Temperatur stabilisierten PCB
+ 
+Till end of October: 
+- [x] Matei fragen ob wir ALP zerfälle im neuen Framework 
+	- LEPTO -DIS? Wirkungsquerschnitt steigt mit $1/q^2$ es sollten viel mehr scattering geben, der nicht tiefineleastisch ist. Resonate Production der Formfaktor bei $q^2 = 0$ ist 1- der integrierete wirkungsquerschnitt kann nicht divergieren 
+	- besorgt über den teil der nicht drin ist 
+	- Was macht das Hadronische System im Endzustand
+
+- [ ] Bring Code (and setup till end of October) to an end: 
+	- [x] Test different WOMs form Freiburg 
+		- [ ] and send it back
+	- [x] normalize Measurements to mean of the first row 
+	- [ ] try to reduce the noice in the PMT when having the new PCB installed
+	- [x] does the transmission fit simulation of the thickness of the dye?
+	- [ ] compare PMT response with simulation
+	- [ ] Monitor High Voltage on PMT
+		- [ ] Messungen mit verschiedenener HV PMT +- 10V 
+	- [ ] wom_quality_control repository füllen
+		- [x] WOMqc class aufteilen
+		- [ ] Doku
+		- [x] Heatup
+		- [x] Temperature Korrekturen implementieren
+			- [x] Check if this was done correctly
+		- [ ] Kalibrierung des PMTs und der SiPMs
 # August - October 2026
 - Maik ist auf unbestimmte Zeit nicht mehr da. 
 - [x] Checken, ob mit der DAAD alles klar geht.
