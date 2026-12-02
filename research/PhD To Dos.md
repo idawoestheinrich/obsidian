@@ -29,7 +29,7 @@ Ask about uncertainties, look at coordinates of the plots
 - [ ] Git SBT plannen 
 - [ ] Do the tutorial on aegir  https://indico.cern.ch/event/1730912/sessions/687277/#20261021 
 - [x] Stundenabrechnung für die letzten zwei Monate machen
-- [ ] Fellow SHiP at CERN after phd? 
+- Fellow SHiP at CERN after phd? 
 - [x] How big is the fraction of secondary photons detected by the sipm 
 - [ ] How does the theoretical tickness compare to the real one
 - [x] Heiko nach Termin für die Besprechung des Zwischenstands fragen
@@ -37,12 +37,13 @@ Ask about uncertainties, look at coordinates of the plots
 - [ ] Notausschalter 
 	- [ ] Kameras
 - [ ] Webinterface
+- [ ] Maik nach der Aufbewahrungsplatte fragen
 - [ ] Git für SHiP outreach
 	- [ ] Readmes auf Gitlab Erklärungen zu den Bildern
 - [x] Reisekostenabrechnung Kollaborationsmeeting
 - [ ] Welche pipette könnten wir verwenden?
 - [ ] Fluorescence der Farbe regelmäßig testen?
-- [ ] Abstract DPG Tagung bis 15.Dezember
+- [ ] Abstract DPG Tagung bis 15.Dezember 
 - [x] Target links in den Abbildung 
 - [x] Messung mit der LED Intensität über die Amplitude der Photomultiplier
 - [ ] Liste mit Sachen die fehlen/Folie anbringen
