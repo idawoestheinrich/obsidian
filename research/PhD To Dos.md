@@ -27,7 +27,9 @@ Ask about uncertainties, look at coordinates of the plots
 - Bescheid sagen, dass man im Chemielabor arbeitet
 - [x] Git befülllen 
 - [ ] Git SBT plannen 
-- [ ] Spandan (Spondon) testbeam-analysis und 3 Datensätze schicken, Fairhurst thesis 
+- [x] Spandan (Spondon) testbeam-analysis und 3 Datensätze schicken, Fairhurst thesis 
+- [ ] Nichols email an Daniel Weiterleiten
+- [ ] Zusätzliche kurzfristige Tätigkeit melden 2x
 - [ ] Do the tutorial on aegir  https://indico.cern.ch/event/1730912/sessions/687277/#20261021 
 - [x] Stundenabrechnung für die letzten zwei Monate machen
 - Fellow SHiP at CERN after phd? 
