@@ -26,7 +26,10 @@ Ask about uncertainties, look at coordinates of the plots
 - Maik ist auf unbestimmte Zeit nicht mehr da. 
 - Bescheid sagen, dass man im Chemielabor arbeitet
 - [x] Git befülllen 
-- [ ] Git SBT plannen 
+- [x] Git SBT plannen 
+	- [ ] Git SBT wiki und readmes
+- [ ] DPG 2027
+	- [ ] Abs
 - [x] Spandan (Spondon) testbeam-analysis und 3 Datensätze schicken, Fairhurst thesis 
 - [ ] Nichols email an Daniel Weiterleiten
 - [ ] Zusätzliche kurzfristige Tätigkeit melden 2x
