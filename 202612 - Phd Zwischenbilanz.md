@@ -1,3 +1,11 @@
+# Fragen
+- Worüber sollte ich bei der DPG reden? 
+- Was ist das Kriterium bei einem PHD an SHiP für die Anzahl der Veröffentlichten Paper? 
+- Wie soll das Story telling meiner Arbeit aussehen, wie die Timeline? 
+
+- Grober Zeitplan der nächsten 2 Jahre und 8 Monate
+- Was sollte ich prorisieren?
+
 ## **1. WOM characterisation and optical performance**
 *Major research area*
 -investigated the optical properties and response of WOMs, particularly how their performance depends on coating, geometry and optical coupling.
@@ -56,7 +64,6 @@ You have also made considerable progress in developing the software infrastructu
 - Improved data handling and storage efficiency.
 - Structured code into reusable classes and functions.
 - Integrated work into CERN GitLab repositories.
-
 ## **4. Test beams, collaboration and SHiP integration**
 Your work has also extended beyond the laboratory, contributing to the wider SHiP collaboration.
 **Completed work:**
@@ -72,8 +79,6 @@ Your work has also extended beyond the laboratory, contributing to the wider SHi
 - Prepared presentations on WOM characterisation and quality control.
     
 - Worked on the integration and documentation of WOM-related hardware and software.   
-
-
 # **2. Additional achievements worth mentioning**
 These might not be the central scientific story, but they demonstrate your contribution to the project and your development as a researcher.
 ### **5. Experimental infrastructure and hardware development**
@@ -89,7 +94,98 @@ You have also been actively involved in communicating your research:
 - Presented at SHiP collaboration meetings.
 - Presented at the Deutsche Physikerinnen Tagung.
 - Contributed to the SHiP outreach strategy.
+- Contributed to the following papers:
+	- with masterthesis:
+		- A Modular Tracking Calorimeter Based on Fiber-Structured Scintillators
+	- By proof reading/picture editing (sorted by the amount of work I put into them)
+		- Performance of a first multi-cell WOM-based liquid scintillator detector as prototype for the SHiP3 Surrounding Background Tagger
+		- Tunable Light Scattering in Organic Scintillators via Nanoparticle Doping: Fabrication, Characterization, and Application Prospects for Fiber-Readout Tracking Detector
+**6. Teaching and Supervison**
 - Shared Supervision of 4 Bachelor students (Julian, Leonie, Nico, Spandan).
-- Contributed (by proof reading, Masterthesis) to 
-
+- Grundpraktikum/Einführungspraktikum/Optik Übungen
+		
 These are worth mentioning, especially if your audience is interested in your overall PhD development.
+
+## **Timeline**
+1. **August 2025 — Optical coupling and mechanical integration**
+    - SetUp with LEDs/PMT and photosensors
+    - Performed the first optical-coupling tests.
+    - Tested how thin the optical coupling layer could be and tried alternative glycerol application methods.
+    - Investigated how the holding structure should interface with the WOM and PMT.
+    - Started considering how to make the WOM easier to mount and remove.
+
+2. **September 2025 — SiPM hardware development**
+    - Developed and checked the SiPM board design in Fusion 360.
+    - Discussed and checked the design with colleagues.
+    - Continued work on the mechanical integration of the SiPM.
+ 
+3. **Late 2025 / early 2026 — Readout and measurement infrastructure**
+    - Worked on the SiPM PCB production and the required cabling and power supplies.
+    - Developed the PMT/LED long-term measurement.
+    - Repeated measurements with a WOM - ring at different distances/ different ring materials - no reference measurement.
+    - Started documenting the QC procedure in a _HowToQualityControl_ document.
+    - Began defining what information the QC web interface should contain.
+
+    
+4. **March 2026 — Diagnostics, temperature dependence and software corrections**
+    - Investigated SiPM dark counts and gain as a function of temperature.
+    - Compared measurements with a reference SiPM.
+    - Implemented and checked baseline correction during data taking.
+    - Reviewed the integration-window choice and background spectra.
+    - Worked on adjusting the SiPM bias voltage according to temperature.
+    - Diagnosed the setup and discussed improvements with the workshop.
+    - Developed a new collimation and reflection structure.
+    
+5. **April 2026 — Mechanical improvements and data evaluation**
+    - Installed a new holding structure.
+    - Worked on the collimation structure.
+    - Analysed light yield as a function of PMT distance.
+    - Plotted long-term measurements using both external and internal SiPMs.
+    - Included baseline correction in heatmaps and evaluated pull distributions and statistical errors.
+   
+6. **May–June 2026 — Systematic measurements and validation**
+    - Measured WOMs from the test beam.
+    - Repeated measurements with a WOM and ring, including an uncoated WOM tube.
+    - Investigated the temperature dependence of the SiPM gain and checked the setup's behaviour.
+    - Examined PMT monitoring and the possibility of monitoring its high voltage.
+    - Prepared comparisons of WOM response, transmission, PMT distance and rotation for collaboration discussions.
+        
+7. **August–October 2026 — Consolidation of software and temperature handling**
+    - Split the `WOMqc` class into more manageable parts.
+    - Implemented the heat-up function.
+    - Implemented and checked temperature corrections.
+    - Normalised measurements to the mean of the first row (not always)
+	    - Test for every measurement if it stays the same an what the difference is
+    - Tested different WOMs from Freiburg and checked transmission measurements against simulations of dye thickness.
+
+    
+    **Still open in the notes:** PMT and SiPM calibration, documentation of the repository, reducing PMT noise with the new PCB, and comparing PMT response with simulation.
+
+
+# Questions to answer: 
+**Slide 2 – WOM characterisation**
+- How many different WOMs have you measured?
+- What is the variation in light yield between different WOMs?
+- How reproducible are repeated measurements?
+- What did you learn from rotating the WOM?
+- How does the PMT distance affect the measured response?
+
+**Slide 3 – Optical coupling and coating**
+- How much does optical coupling improve the measured signal?
+- Which coupling material works best?
+- What is the influence of the reflector material?
+- Can you reliably determine coating thickness from transmission measurements?
+- How well does the simulation agree with the measurements?
+
+**Slide 4 – Quality-control setup**
+- What is the current configuration of the setup?
+- What are the main improvements compared to the original setup?
+- What parameters can you measure automatically?
+- How stable is the LED reference?
+- What are the main remaining systematic uncertainties?
+
+**Slide 5 – Software and analysis**
+- How much of the analysis is automated?
+- What is the achieved precision of the measurements?
+- How do temperature corrections influence the results?
+- How much has the baseline correction improved the signal extraction?
