@@ -164,7 +164,9 @@ These are worth mentioning, especially if your audience is interested in your ov
 
 # Questions to answer: 
 **Slide 2 – WOM characterisation**
-- How many different WOMs have you measured?
+- How many different WOMs have you measured? - 
+	- 6  Cell L - 6 WOMs testbeam [[Testbeam Autumn 2025 WOM Measurements]]
+	- 2 - Cell A - top and bottom [[W]]
 - What is the variation in light yield between different WOMs?
 - How reproducible are repeated measurements?
 - What did you learn from rotating the WOM?
