@@ -189,3 +189,74 @@ These are worth mentioning, especially if your audience is interested in your ov
 - What is the achieved precision of the measurements?
 - How do temperature corrections influence the results?
 - How much has the baseline correction improved the signal extraction?
+
+# **Proposed thesis structure**
+Working table of contents · chapter and subsection titles can be refined later
+
+**1. Introduction**
+- 1.1 Beyond the Standard Model and hidden-sector particles
+- 1.2 The SHiP experiment
+- 1.3 The experimental challenge of background suppression
+- 1.4 The Surrounding Background Tagger
+- 1.5 Scope and objectives of this thesis
+    
+**2. The Surrounding Background Tagger**
+- 2.1 Role of the SBT in the SHiP detector
+- 2.2 Detector concept and design
+- 2.3 Liquid scintillator and light production
+- 2.4 Wavelength-Shifting Optical Modules
+- 2.5 SiPM readout and signal formation
+- 2.6 Requirements for detector performance and quality control
+    
+
+**3. Optical Characterisation of Wavelength-Shifting Optical Modules**
+- 3.1 Experimental setup and measurement principle
+- 3.2 Optical transmission and absorption
+- 3.3 Influence of coating properties and thickness
+- 3.4 Optical coupling and reflector configurations
+- 3.5 Geometrical effects: rotation and PMT distance
+- 3.6 Repeatability and systematic uncertainties
+- 3.7 Comparison with simulations
+    
+
+**4. Development of a Quality-Control System**
+- 4.1 Requirements and design goals
+- 4.2 Mechanical and optical setup
+- 4.3 Photosensor readout and electronics
+- 4.4 LED-based monitoring and long-term measurements
+- 4.5 SiPM characterisation and temperature dependence
+- 4.6 Data acquisition and analysis software
+- 4.7 Baseline and temperature corrections
+- 4.8 Measurement reproducibility and validation
+- 4.9 Remaining calibration and systematic uncertainties
+    
+
+**5. SBT Performance and Detector Studies**
+- 5.1 Measurement campaigns and test-beam studies
+- 5.2 WOM response and light yield
+- 5.3 Comparison of different WOMs
+- 5.4 Position, geometry and optical-coupling effects
+- 5.5 Implications for detector performance and quality control
+    
+
+**6. Physics Application: Sensitivity to Two-Photon ALP Signals**
+- 6.1 ALPs and the \(a\rightarrow\gamma\gamma\) signature
+- 6.2 Expected signal topology at SHiP
+- 6.3 Role of the SBT in the diphoton search
+- 6.4 Simulation and analysis strategy
+- 6.5 Photon interactions and energy deposition in the SBT
+- 6.6 Signal acceptance and possible veto effects
+- 6.7 Background rejection and complementary information
+- 6.8 Feasibility and limitations
+
+**7. Conclusions and Outlook**
+- 7.1 Summary of detector-development results
+- 7.2 Main results of the QC studies
+- 7.3 Implications for the SHiP experiment
+- 7.4 Outlook for the ALP study and future detector applications
+    
+
+**Appendices**
+- A. Electronics and readout configurations
+- B. Additional calibration and measurement plots
+- C. Analysis software and supplementary methods
