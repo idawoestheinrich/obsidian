@@ -1,3 +1,9 @@
+---
+tags:
+  - type/measurement
+aliases:
+date:
+---
 # 20262704
 # Transmission
 

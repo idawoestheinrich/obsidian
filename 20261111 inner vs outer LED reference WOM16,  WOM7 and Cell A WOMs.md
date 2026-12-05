@@ -1,3 +1,8 @@
+---
+tags:
+aliases:
+date:
+---
 
 ![[Pasted image 20261111155228.png]]
 

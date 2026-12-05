@@ -1,3 +1,9 @@
+---
+tags:
+  - type/measurement
+aliases:
+date:
+---
 ## Over LED distance to PMT
 ### Transmission
 For WOM16 and WOM7 change in transmittance corresponse to a 

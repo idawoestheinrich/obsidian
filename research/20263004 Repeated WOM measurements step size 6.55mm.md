@@ -1,3 +1,9 @@
+---
+tags:
+  - type/measurement
+aliases:
+date:
+---
 # 20263004
 #### Normalized transmission devided by reference SiPM
 ##### 1

@@ -3,6 +3,8 @@ theme: simple
 height: 566
 margin: 0
 maxScale: 6
+tags:
+  - type/measurement
 ---
 **<!-- slide template="[[tpl-con-2-4-box]]" -->
 

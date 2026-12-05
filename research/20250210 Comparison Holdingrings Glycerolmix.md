@@ -3,6 +3,8 @@ theme: simple
 height: 566
 margin: -5
 maxScale: 6
+tags:
+  - type/measurement
 ---
 ---
 ###### Last week I showed the comparison between the WOM response of repeated measurements on the same tube and the comparison between different holding rings with the result that the variation with the different rings was not much greater than the variation in different measurements on the same WOM without a ring. 

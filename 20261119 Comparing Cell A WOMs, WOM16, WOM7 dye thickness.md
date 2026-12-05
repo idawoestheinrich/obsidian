@@ -1,3 +1,9 @@
+---
+tags:
+  - type/measurement
+aliases:
+date:
+---
 ### Dye thickness determined with 3 measurements on WOM 16 and 2 measurements on an uncoated WOM
 ![[Pasted image 20261119182726.png]]
 ![[Pasted image 20261119182834.png]]

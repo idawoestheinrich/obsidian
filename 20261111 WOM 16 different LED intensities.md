@@ -1,3 +1,9 @@
+---
+tags:
+  - type/measurement
+aliases:
+date:
+---
 Für PMMA liegt der Thermischer Ausdehnungskoeffizient bei ca. 0,07 mm/(m·K).
 
 - with a temperature change of 1K and approx 0.01m PMMA 

@@ -16,6 +16,7 @@
 	Zeigen Sie, dass für minimales δ gelten muss: θe1 = θt2.ZeigenSie
 	außerdem, dass obige Beziehung für den Brechungsindex n richtig ist.
 	11e) Soll das für ein Brewster prisma oder für ein gleichseitiges prisma berechnet werden?
+- Präsenzübung7: - Vorzeichen konvention M = $\phi_3/-\phi_2$
 
 - [[2. Übung Optik WS2026-27]]
 - [[3. Übung Optik WS2026-27]]

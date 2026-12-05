@@ -1,6 +1,12 @@
+---
+tags:
+  - type/measurement
+aliases:
+date:
+---
 - Reproducibility of the measurents without WOM appears to be less reliable
 
-**BUT:** **Ratio between measurement on uncoated WOM and without WOM:**
+**BUT:** **Ratio between 20250923 Comparison Holdingringsmeasurement on uncoated WOM and without WOM:**
 determined with:
 - **inner LED** 0.92 +-0.01
 - **outer LED** 0.918 +- 0.006

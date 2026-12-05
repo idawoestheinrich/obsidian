@@ -166,16 +166,32 @@ These are worth mentioning, especially if your audience is interested in your ov
 **Slide 2 – WOM characterisation**
 - How many different WOMs have you measured? - 
 	- 6  Cell L - 6 WOMs testbeam [[Testbeam Autumn 2025 WOM Measurements]]
-	- 2 - Cell A - top and bottom [[W]]
+	- 2 - Cell A - top and bottom [[20261111 Comparing Cell A WOMs with WOM16 and WOM7]]
+	- uncoated vs no WOM 
+	- Thin coated WOM
+	- 4 WOMs coated with differnent velocities 
+		- 2 double coated
+		- 2 coated once
+	- Photobleached WOM
 - What is the variation in light yield between different WOMs?
 - How reproducible are repeated measurements?
+	- ![[WOM_vs_noWOM.pdf]]
+	- Problems:
+		- optical coupling not reliable 
+		- Temperature changes
+		- SiPM saturation 
 - What did you learn from rotating the WOM?
+	- Measurements not the same 
 - How does the PMT distance affect the measured response?
 
 **Slide 3 – Optical coupling and coating**
 - How much does optical coupling improve the measured signal?
 - Which coupling material works best?
-- What is the influence of the reflector material?
+	- Tested frischhaltefolie
+	- Glycerol and glycerol + chemical that makes it less viscose
+	- Air 
+- What is the influence of the reflector material of the ring?
+	- [[20250923 Comparison Holdingrings]]
 - Can you reliably determine coating thickness from transmission measurements?
 - How well does the simulation agree with the measurements?
 
