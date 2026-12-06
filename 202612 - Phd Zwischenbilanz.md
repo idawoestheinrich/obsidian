@@ -175,6 +175,9 @@ These are worth mentioning, especially if your audience is interested in your ov
 	- Photobleached WOM
 - What is the variation in light yield between different WOMs?
 - How reproducible are repeated measurements?
+	- [[20260703 WOM 11 reproducability]] - in July 
+		- PMT - variation normalized to reference +- 10%
+		- Probably an effect of the reference 
 	- ![[WOM_vs_noWOM.pdf]]
 	- Problems:
 		- optical coupling not reliable 
