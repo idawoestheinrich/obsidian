@@ -3,17 +3,17 @@
 - Wie soll das Story telling meiner Arbeit aussehen, wie die Timeline? 
 	- Was sollte mit rein und was gehört nicht in eine Dr. Arbeit?
 		- Sollte ich die Hardware improvements mit in die Arbeit nehmen? 
-			- Viele Kleinschrittige und wahrscheinlich uninteressante anpassungen.
-	- Grober Zeitplan der nächsten 2 Jahre und 8 Monate
+			- Viele kleinschrittige und wahrscheinlich uninteressante Anpassungen.
+- Grober Zeitplan der nächsten 32 Monate - Frag bei den Chapers was wann passieren sollte - Wann sollte ich eine erste Version haben, wann anfangen zu schreiben etc.
 	- Was sollte ich priorisieren?
-- Worüber sollte ich bei der DPG reden? 
-- Was ist das Kriterium bei einem PHD an SHiP für die Anzahl der Veröffentlichten Paper? 
-- Wenn ich in der Wissenschaft bleiben will - worauf sollte ich achten in den nächsten Jahren?
+- Worüber sollte ich bei der DPG reden? - Quality Control Weiterentwicklung?
+- Was ist das Kriterium bei meinem PhD für die Veröffentlichung von Papern? (bisher stehe ich auf 7. Artikeln, habe aber nicht als “Hauptautorin” daran mitgewirkt)
 - Hast du Feedback zu meiner Arbeitsweise 
 	- Kommt etwas bei mir zu kurz?- Sollte ich mehr auf eine bestimmte Sache achten? 
 	- Erfülle ich meine Aufgaben schnell genug?
 	- Erfülle ich meine Aufgaben gut genug? 
 	- Erfülle ich meine Aufgaben selbstständig genug?
+- Wenn ich in der Wissenschaft bleiben will - worauf sollte ich achten in den nächsten Jahren?
 
 ## **The thesis storyline**
 1. **Why?**
@@ -24,6 +24,12 @@
      - **Build the tools to understand the components**
 	-  **Evaluate performance**
 4. **Explore the physics potential**
+
+**Colorcode:** 
+Other peoples work and theory
+Closest to completion 
+==🟡Started with/Looked into it== 
+==🟣Not started==
 # **Proposed thesis structure**
 Working table of contents · chapter and subsection titles can be refined later
 
