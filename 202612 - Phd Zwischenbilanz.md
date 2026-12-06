@@ -220,7 +220,7 @@ These are worth mentioning, especially if your audience is interested in your ov
 		- top_1, PMT outer LED norm. to reference:
 			- 20989 +-  163
 - How reproducible are repeated measurements?
-	- [[20260703 WOM 11 , WOM 7, WOM16 reproducability]] - in June/ July 
+	- [[20260703 WOM 11 , WOM 7, WOM16 reproduceability]] - in June/ July 
 		- Measurements above WOM transmission/reference: 
 			- In: 1.4584 +- 0.1641 
 				-  11.25% variation
@@ -253,15 +253,27 @@ These are worth mentioning, especially if your audience is interested in your ov
 
 **Slide 3 – Optical coupling and coating**
 - How much does optical coupling improve the measured signal?
-	- 
+	- From measurements a year ago it looks like almost twice as much signal 
+		- [[Test Optical Coupling vs Air]]
+	- Not clear what the systematics are 
+	- Coupling with glycerol sees to be less reproduceable
 - Which coupling material works best?
 	- Tested frischhaltefolie
 	- Glycerol and glycerol + chemical that makes it less viscose
 	- Air 
 - What is the influence of the reflector material of the ring?
 	- [[20250923 Comparison Holdingrings]]
+	- Polished Aluminium looks best - Not clear what the systematics are 
+	- No reference
+	- Steel could also work - Should be tested again 
 - Can you reliably determine coating thickness from transmission measurements?
+	- We can somewhat estimate the thickness, but it would be good to actually measure it again 
+	- Effects from secondary photons [[20261123 Secondary WLS photons fraction]]
+		- Should be shown in meeting 
+	- [[20261119 Comparing Cell A WOMs, WOM16, WOM7 dye thickness]]
 - How well does the simulation agree with the measurements?
+	- Same tendency - fit still needs to be performed
+		- Write Yuriy about it
 
 **Slide 4 – Quality-control setup**
 - What is the current configuration of the setup?
@@ -279,7 +291,8 @@ These are worth mentioning, especially if your audience is interested in your ov
 # **Proposed thesis structure**
 Working table of contents · chapter and subsection titles can be refined later
 
-**1. Introduction**
+**1. Introduction - The Hidden Sector - The SHiP Experiment**
+This chapter introduces the scientific motivation for the SHiP experiment and places my work in the context of searches for new physics beyond the Standard Model
 - 1.1 Beyond the Standard Model and hidden-sector particles
 - 1.2 The SHiP experiment
 - 1.3 The experimental challenge of background suppression
@@ -287,43 +300,46 @@ Working table of contents · chapter and subsection titles can be refined later
 - 1.5 Scope and objectives of this thesis
     
 **2. The Surrounding Background Tagger**
+describes the SBT and the detector technology relevant to my work. It provides the background needed to understand the experimental studies in the following chapters.
 - 2.1 Role of the SBT in the SHiP detector
 - 2.2 Detector concept and design
 - 2.3 Liquid scintillator and light production
 - 2.4 Wavelength-Shifting Optical Modules
 - 2.5 SiPM readout and signal formation
 - 2.6 Requirements for detector performance and quality control
-    
 
-**3. Optical Characterisation of Wavelength-Shifting Optical Modules**
-- 3.1 Experimental setup and measurement principle
-- 3.2 Optical transmission and absorption
-- 3.3 Influence of coating properties and thickness
-- 3.4 Optical coupling and reflector configurations
-- 3.5 Geometrical effects: rotation and PMT distance
-- 3.6 Repeatability and systematic uncertainties
-- 3.7 Comparison with simulations
-    
+**4. Wavelength-Shifting Optical Modules**
 
-**4. Development of a Quality-Control System**
-- 4.1 Requirements and design goals
-- 4.2 Mechanical and optical setup
-- 4.3 Photosensor readout and electronics
-- 4.4 LED-based monitoring and long-term measurements
-- 4.5 SiPM characterisation and temperature dependence
-- 4.6 Data acquisition and analysis software
-- 4.7 Baseline and temperature corrections
-- 4.8 Measurement reproducibility and validation
-- 4.9 Remaining calibration and systematic uncertainties
-    
+**5. Physical Characterisation of the WOM**
 
-**5. SBT Performance and Detector Studies**
+**3. Development of a Quality-Control System**
+This chapter describes the development of the experimental setup and analysis tools used to characterise WOMs systematically.  - it brings together your hardware, electronics, software and measurement work.
+- 3.1 Requirements and design goals
+- 3.2 Mechanical and optical setup
+- 3.3 Photosensor readout and electronics
+- 3.4 LED-based monitoring and long-term measurements
+- 3.5 SiPM characterisation and temperature dependence
+- 3.6 Data acquisition and analysis software
+- 3.7 Baseline and temperature corrections
+- 3.8 Measurement reproducibility and validation
+- 3.9 Remaining calibration and systematic uncertainties
+
+**4. Optical Characterisation of Wavelength-Shifting Optical Modules**
+chapter presents the experimental investigation of the optical properties and response of the WOMs. It focuses on understanding how the modules behave and which parameters influence their measured performance.
+
+- 4.1 Experimental setup and measurement principle
+- 4.2 Optical transmission and absorption
+- 4.3 Influence of coating properties and thickness
+- 4.4 Optical coupling and reflector configurations
+- 4.5 Geometrical effects: rotation and PMT distance
+- 4.6 Repeatability and systematic uncertainties
+- 4.7 Comparison with simulations
+
+(**5. SBT Prototype Performance and Detector Studies**)
+This chapter  measurement methods to investigate the response and performance of the WOMs under different conditions.
 - 5.1 Measurement campaigns and test-beam studies
-- 5.2 WOM response and light yield
-- 5.3 Comparison of different WOMs
-- 5.4 Position, geometry and optical-coupling effects
-- 5.5 Implications for detector performance and quality control
-    
+- 5.2 How does the WOM quality influence the detector performance?
+- 5.4 Position, geometry and optical-coupling effects?
 
 **6. Physics Application: Sensitivity to Two-Photon ALP Signals**
 - 6.1 ALPs and the \(a\rightarrow\gamma\gamma\) signature
@@ -341,7 +357,6 @@ Working table of contents · chapter and subsection titles can be refined later
 - 7.3 Implications for the SHiP experiment
 - 7.4 Outlook for the ALP study and future detector applications
     
-
 **Appendices**
 - A. Electronics and readout configurations
 - B. Additional calibration and measurement plots
