@@ -15,20 +15,28 @@
 	- Erfülle ich meine Aufgaben gut genug? 
 	- Erfülle ich meine Aufgaben selbstständig genug?
 
-
+## **The thesis storyline**
+1. **Why?**
+    The physics motivation and the role of SHiP and the SBT. 
+2. **What?**
+    The SBT detector concept and the WOM technology.
+3. **Understanding the components**
+     - **Build the tools to understand the components**
+	-  **Evaluate performance**
+4. **Explore the physics potential**
 # **Proposed thesis structure**
 Working table of contents · chapter and subsection titles can be refined later
 
 **1. Introduction - The Hidden Sector - The SHiP Experiment**
 *This chapter introduces the scientific motivation for the SHiP experiment and places the work in the context of searches for new physics beyond the Standard Model*
-- The Hidden Sector  
-- Motivation 
-- Portal Description 
-	- Dark Vectors 
-	- Dark Scalars 
-	- Neutrino Portal 
-	- Axion-like Particles 
-	- Experimental Signatures 
+	The Hidden Sector  
+	Motivation 
+	Portal Description 
+		Dark Vectors 
+		Dark Scalars 
+		Neutrino Portal 
+		Axion-like Particles 
+		Experimental Signatures 
 
 **2. The SHiP Experiment** 
 	Beam Dump Experiments
@@ -37,12 +45,12 @@ Working table of contents · chapter and subsection titles can be refined later
 	
 **3. The Surrounding Background Tagger**
 *describes the SBT and the detector technology. It provides the background needed to understand the experimental studies in the following chapters.*
-- Role of the SBT in the SHiP detector
-- Detector concept and design
-- Light Production and Attenuation
-- Light Collection 
-- Front-end Electronics
-- Performance Requirements
+	Role of the SBT in the SHiP detector
+	 Detector concept and design
+	 Light Production and Attenuation
+	 Light Collection 
+	 Front-end Electronics
+	 Performance Requirements
 
 **4. Wavelength-Shifting Optical Module** (WOM)
 	Concept 
@@ -67,51 +75,54 @@ Working table of contents · chapter and subsection titles can be refined later
 	Development of a Quality-Control System
 		This chapter describes the development of the experimental setup and analysis tools used to characterise WOMs systematically.  - it brings together hardware, electronics, software and measurement work
 		The Setup  (Add a setup for the Quality Control with SiPMs?)			 	
-			 3.1 Requirements and design goals
-			 3.2 Mechanical and optical setup
-			 3.3 Photosensor readout and electronics
+			 Requirements and design goals
+			 Mechanical and optical setup
+			 Photosensor readout and electronics
 			 SiPM characterisation and temperature dependence
 			 LED variation - long-term measurements
-			 3.6 Data acquisition and analysis software
+			 Data acquisition and analysis software
 			 Baseline and temperature corrections
-			 3.8 Measurement reproducibility and validation/Evaluation Techniques
+			 Measurement reproducibility and validation/Evaluation Techniques
 		Systematics of the Measurements 
 		Results 
-			 Optical transmission and absorption
+			 Optical transmission and response
 			 Influence of coating properties and thickness
-			 Optical coupling and reflector configurations
+			 Optical coupling and reflector configurations 
+			 Different holding ring materials and positions
 			 Geometrical effects: rotation and PMT distance
 			 Comparison with simulations
 			 Efficiency (Can we test how many photons are emitted depending on temperature and LED intensity?)
-	WOM Tube Production and transport
-		The New Coating Setup
+			Aging test
+	WOM Tube Production and transport?
+		The New Coating Setup?
+		Storage and Transport? 
 	Systematics
 		Repeatability and systematic uncertainties
 		Systematic Errors 
 		Uncertainties from the WLS Tube .
 		Minor Systematics 
 
-(**6. SBT Prototype Performance and Detector Studies - with Testbeam 2027 coming up **)
-How do the WOMs behave within SBT cells - testbeam results ? 
-- 5.1 Test-beam studies from 2025/2026/2027? 
-- 5.2 How does the WOM quality influence the detector performance?
-- 5.4 Position, geometry and optical-coupling effects?
+**(6. SBT Prototype Performance and Detector Studies - with Testbeam 2027 coming up - Could be nice storytelling wise)**
+*How do the WOMs behave within SBT cells - How do the SBT prototypes behave?*
+	Small Test-beam studies from 2025/2026/2027? 
+	How does the WOM quality influence the detector performance?
+	Position, geometry and optical-coupling effects
 
 **7. Physics Application: Sensitivity of SBT to ALP Signals**
-- 6.1 ALPs and the \(a\rightarrow\gamma\gamma\) signature
-- 6.2 Expected signal topology at SHiP
-- 6.3 Role of the SBT in the diphoton search
-- 6.4 Simulation and analysis strategy
-- 6.5 Photon interactions and energy deposition in the SBT
-- 6.6 Signal acceptance and possible veto effects
-- 6.7 Background rejection and complementary information
-- 6.8 Feasibility and limitations
+*How could we now use this technique to tag not only background, but also detect ALPs*
+	ALPs and the $(ALP\rightarrow\gamma\gamma)$ signature
+	Expected signal topology at SHiP
+	Simulation and analysis strategy
+	Photon interactions and energy deposition in the SBT
+	Signal acceptance and possible veto effects
+	Background rejection 
+	Feasibility and limitations
 
 **7. Conclusions and Outlook**
-- 7.1 Summary of detector-development results
-- 7.2 Main results of the QC studies
-- 7.3 Implications for the SHiP experiment
-- 7.4 Outlook for the ALP study and future detector applications
+	Summary of detector-development results
+	Main results of the QC studies
+	Implications for the SHiP experiment
+	Outlook for the ALP study and future detector applications
     
 **Appendices**
 - A. Electronics and readout configurations
