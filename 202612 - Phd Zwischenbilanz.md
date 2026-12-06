@@ -181,15 +181,60 @@ These are worth mentioning, especially if your audience is interested in your ov
 		- 2 coated once
 	- Photobleached WOM
 - What is the variation in light yield between different WOMs?
-	- In the testbeam WOMs
+	- [[20261206 Light yield variation testbeam WOMs]]
+	- In the testbeam WOMs:
+	- Transmission inner LED- variation 2%
+		- WOM16_1, Transmission inner LED norm. to reference:  
+			- 2.55 +- 0.02 
+		- WOM_7, Transmission inner LED norm. to reference:  
+			- 2.54 +-  0.02
+		- bottom_1, Transmission inner LED norm. to reference:
+			- 2.50 +-  0.02 
+		- top_1, Transmission inner LED norm. to reference:
+			- 2.50 +- 0.02
+	- Transmission outer LED- variation 3%
+		- WOM16_1, Transmission outer norm. to reference:
+			- 1.653 +-  0.012
+		- WOM_7, Transmission outer norm. to reference: 
+			- 1.609 +- 0.012
+		- bottom_1, Transmission outer norm. to reference: 
+			- 1.606+- 0.011
+		- top_1, Transmission outer norm. to reference: 
+			- 1.615 +- 0.011
+	- PMT inner LED- variation 3%
+		- WOM16_1, PMT inner LED norm. to reference: 
+			- 28677 +- 263
+		- WOM_7, PMT inner LED norm. to reference: 
+			- 29378  +- 268 
+		- bottom_1, PMT inner LED norm. to reference:
+			- 29059 +- 261 
+		- top_1, PMT inner LED norm. to reference: 
+			- 29523+- 262
+	- PMT outer LED- variation 8%
+		- WOM16_1, PMT outer LED norm. to reference: 
+			- 19419 +- 153
+		- WOM_7, PMT outer LED norm. to reference: 
+			- 19836 +- 161
+		- bottom_1, PMT outer LED norm. to reference: 
+			- 20566 +- 161
+		- top_1, PMT outer LED norm. to reference:
+			- 20989 +-  163
 - How reproducible are repeated measurements?
 	- [[20260703 WOM 11 , WOM 7, WOM16 reproducability]] - in June/ July 
-		- Measurements above WOM: 
-			- In: 4.7773149364714556 +/- 0.09134872144279788 1.9121352194182202 % Out: 2.9324847591251593 +/- 0.01151264358113088 0.39259005678738523 %
+		- Measurements above WOM transmission/reference: 
+			- In: 1.4584 +- 0.1641 
+				-  11.25% variation
+			- Out:  0.7243 +- 0.1127 - 
+				- 15.57% % variation
 		- PMT - variation normalized to reference +- 10%
 		- Probably an effect of the reference - but not only 
 		- [[20260617 Julian Comparison WOM 11, WOM16, WOM 7]]
 	- [[20261111 Comparing Cell A WOMs with WOM16 and WOM7]]
+		- Measurements above WOM transmission/reference: 
+			- In: 4.78 +/- 0.09
+				- 1.9 %  variation
+			- Out: 2.93 +/- 0.01
+				- 0.4 % variation
 		- PMT - variation normalized to reference ca +- 3%
 		- Transmission variation ca +- 1% 
 		-![[WOM_vs_noWOM.pdf]]
@@ -197,12 +242,18 @@ These are worth mentioning, especially if your audience is interested in your ov
 		- optical coupling not reliable 
 		- Temperature changes
 		- SiPM saturation 
+		- Shape of the WOM
+		- Not reliable positioning 
+			- WOM can stand partially on the center circle
 - What did you learn from rotating the WOM?
-	- Measurement @ 0 degrees
+	- Measurement @ 0 degrees looked different every time - variation with temperature clear - 
+	- There is a effect from the setup that still needs to be determined
 - How does the PMT distance affect the measured response?
+	- Response decreases with higher distance but there is also a variation due to dye thickness? 
 
 **Slide 3 – Optical coupling and coating**
 - How much does optical coupling improve the measured signal?
+	- 
 - Which coupling material works best?
 	- Tested frischhaltefolie
 	- Glycerol and glycerol + chemical that makes it less viscose

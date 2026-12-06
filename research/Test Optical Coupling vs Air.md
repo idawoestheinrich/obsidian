@@ -3,6 +3,7 @@ tags:
   - context/testbeam
   - topic/ship/sbt/woms
   - status/wip
+  - type/measurement
 aliases:
 date:
 theme: simple
@@ -96,7 +97,7 @@ maxScale: 6
 ::: title
 ###  WOM Outside LED Glycerol layer-  inner holding structure removed
 :::
-
+![[Pasted image 20251216154103.png]]
 ::: top1
 ![[Pasted image 20251217130312.png]]
 :::

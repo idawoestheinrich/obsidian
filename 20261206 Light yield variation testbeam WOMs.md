@@ -1,0 +1,37 @@
+- In the testbeam WOMs:
+	- Transmission inner LED- variation 2%
+		- WOM16_1, Transmission inner LED norm. to reference:  
+			- 2.55 +- 0.02 
+		- WOM_7, Transmission inner LED norm. to reference:  
+			- 2.54 +-  0.02
+		- bottom_1, Transmission inner LED norm. to reference:
+			- 2.50 +-  0.02 
+		- top_1, Transmission inner LED norm. to reference:
+			- 2.50 +- 0.02
+	- Transmission outer LED- variation 3%
+		- WOM16_1, Transmission outer norm. to reference:
+			- 1.653 +-  0.012
+		- WOM_7, Transmission outer norm. to reference: 
+			- 1.609 +- 0.012
+		- bottom_1, Transmission outer norm. to reference: 
+			- 1.606+- 0.011
+		- top_1, Transmission outer norm. to reference: 
+			- 1.615 +- 0.011
+	- PMT inner LED- variation 3%
+		- WOM16_1, PMT inner LED norm. to reference: 
+			- 28677 +- 263
+		- WOM_7, PMT inner LED norm. to reference: 
+			- 29378  +- 268 
+		- bottom_1, PMT inner LED norm. to reference:
+			- 29059 +- 261 
+		- top_1, PMT inner LED norm. to reference: 
+			- 29523+- 262
+	- PMT outer LED- variation 8%
+		- WOM16_1, PMT outer LED norm. to reference: 
+			- 19419 +- 153
+		- WOM_7, PMT outer LED norm. to reference: 
+			- 19836 +- 161
+		- bottom_1, PMT outer LED norm. to reference: 
+			- 20566 +- 161
+		- top_1, PMT outer LED norm. to reference:
+			- 20989 +-  163
