@@ -2,9 +2,16 @@
 - Worüber sollte ich bei der DPG reden? 
 - Was ist das Kriterium bei einem PHD an SHiP für die Anzahl der Veröffentlichten Paper? 
 - Wie soll das Story telling meiner Arbeit aussehen, wie die Timeline? 
-
+- Soll ich einfach so weiter machen, wie bisher? Kann ich was helfen bei der Finanzierung von SHiP
 - Grober Zeitplan der nächsten 2 Jahre und 8 Monate
-- Was sollte ich prorisieren?
+- Was sollte ich priorisieren?
+- Wenn ich in der Wissenschaft bleiben will - worauf sollte ich achten in den nächsten Jahren?
+- Hast du Feedback zu meiner Arbeitsweise 
+	- Kommt etwas bei mir zu kurz?- Sollte ich mehr auf eine bestimmte Sache achten? 
+	- Erfülle ich meine Aufgaben schnell genug?
+	- Erfülle ich meine Aufgaben gut genug? 
+	- Erfülle ich meine Aufgaben selbstständig genug?
+
 
 ## **1. WOM characterisation and optical performance**
 *Major research area*
@@ -174,17 +181,24 @@ These are worth mentioning, especially if your audience is interested in your ov
 		- 2 coated once
 	- Photobleached WOM
 - What is the variation in light yield between different WOMs?
+	- In the testbeam WOMs
 - How reproducible are repeated measurements?
-	- [[20260703 WOM 11 reproducability]] - in July 
+	- [[20260703 WOM 11 , WOM 7, WOM16 reproducability]] - in June/ July 
+		- Measurements above WOM: 
+			- In: 4.7773149364714556 +/- 0.09134872144279788 1.9121352194182202 % Out: 2.9324847591251593 +/- 0.01151264358113088 0.39259005678738523 %
 		- PMT - variation normalized to reference +- 10%
-		- Probably an effect of the reference 
-	- ![[WOM_vs_noWOM.pdf]]
+		- Probably an effect of the reference - but not only 
+		- [[20260617 Julian Comparison WOM 11, WOM16, WOM 7]]
+	- [[20261111 Comparing Cell A WOMs with WOM16 and WOM7]]
+		- PMT - variation normalized to reference ca +- 3%
+		- Transmission variation ca +- 1% 
+		-![[WOM_vs_noWOM.pdf]]
 	- Problems:
 		- optical coupling not reliable 
 		- Temperature changes
 		- SiPM saturation 
 - What did you learn from rotating the WOM?
-	- Measurements not the same 
+	- Measurement @ 0 degrees
 - How does the PMT distance affect the measured response?
 
 **Slide 3 – Optical coupling and coating**
