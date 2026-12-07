@@ -1,0 +1,15 @@
+
+- Licht ist ein cooler Effekt
+	- Aber mag beim Bauen nicht helfen
+- Durch die Blume - 
+- Ideen vom ATLAS:
+	- Es steht bei Instituten/ Control Raum - Model
+		- To scale mit einer lego figur - ca 1.30m lang
+- Öffentlichkeitsarbeit 
+	- Kurse - Bausatz mitbringen (Masterclass? ) Unterrichtseinheit
+		- In Museen
+	- 10000 teile - ATLAS - ein ganzer Tag
+	- Unterschiedliche Detektortypen und verschiedene Farben.
+	- SHiP - Institute selber zahlen lassen
+		- ATLAS 2000 Euro/ Bricklink 
+- Details - Legende dazu bauen 
