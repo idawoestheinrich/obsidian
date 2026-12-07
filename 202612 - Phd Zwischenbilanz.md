@@ -27,10 +27,10 @@
 
 **Colorcode:** 
 Other peoples work and theory
-Closest to completion 
+==🔵Closest to completion== 
 ==🟡Started with/Looked into it== 
 ==🟣Not started==
-# **Proposed thesis structure**
+# **Proposed thesis structure**==🔵==
 Working table of contents · chapter and subsection titles can be refined later
 
 **1. Introduction - The Hidden Sector - The SHiP Experiment**
@@ -78,8 +78,8 @@ Working table of contents · chapter and subsection titles can be refined later
 		 The Measurement Setup .
 		 Data Evaluation 
 		 Results and Problems 
-	Development of a Quality-Control System
-		This chapter describes the development of the experimental setup and analysis tools used to characterise WOMs systematically.  - it brings together hardware, electronics, software and measurement work
+	==🔵Development of a Quality-Control System -== ==🟣(Add a setup for the Quality Control with WOMs coupled to SiPMs?)==
+==🔵This chapter describes the development of the experimental setup and analysis tools used to characterise WOMs systematically.  - it brings together hardware, electronics, software and measurement work
 		The Setup  (Add a setup for the Quality Control with SiPMs?)			 	
 			 Requirements and design goals
 			 Mechanical and optical setup
@@ -106,15 +106,15 @@ Working table of contents · chapter and subsection titles can be refined later
 		Repeatability and systematic uncertainties
 		Systematic Errors 
 		Uncertainties from the WLS Tube .
-		Minor Systematics 
+		Minor Systematics ==
 
-**(6. SBT Prototype Performance and Detector Studies - with Testbeam 2027 coming up - Could be nice storytelling wise)**
+==🟣**(6. SBT Prototype Performance and Detector Studies - with Testbeam 2027 coming up - Could be nice storytelling wise)**
 *How do the WOMs behave within SBT cells - How do the SBT prototypes behave?*
 	Small Test-beam studies from 2025/2026/2027? 
 	How does the WOM quality influence the detector performance?
 	Position, geometry and optical-coupling effects
 
-**7. Physics Application: Sensitivity of SBT to ALP Signals**
+**7==🟣 Physics Application: Sensitivity of SBT to ALP Signals**
 *How could we now use this technique to tag not only background, but also detect ALPs*
 	ALPs and the $(ALP\rightarrow\gamma\gamma)$ signature
 	Expected signal topology at SHiP
@@ -122,7 +122,7 @@ Working table of contents · chapter and subsection titles can be refined later
 	Photon interactions and energy deposition in the SBT
 	Signal acceptance and possible veto effects
 	Background rejection 
-	Feasibility and limitations
+	Feasibility and limitations====
 
 **7. Conclusions and Outlook**
 	Summary of detector-development results
