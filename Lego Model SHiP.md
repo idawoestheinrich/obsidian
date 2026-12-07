@@ -36,4 +36,9 @@
 	- Wir nutzen Lego steine, aber es ist kein Lego project
 	- Nicht mehr so gerne Projekte
 - Ein Institut - Bricklink - Kompliziert normalerweise mehrere Rechnungen
-- Knapp uber 20 Mo
+- Knapp über 20 Modelle - 200 000 Teile - Zeitraffer video
+- Lego in Kopenhagen beim Nils Bohr Institut vorbei gekommen 
+- Lego bau Wettbewerb am CERN 
+	- Baut einen Teilchendetektor + Namen
+	- 4 - 88 Jahre interessant 
+- Github und website 
