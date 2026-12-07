@@ -10,6 +10,30 @@
 		- In Museen
 	- 10000 teile - ATLAS - ein ganzer Tag
 	- Unterschiedliche Detektortypen und verschiedene Farben.
-	- SHiP - Institute selber zahlen lassen
+	- SHiP - Institute selber zahlen lassen/ Schulen können das nicht leisten
+		- Fördervereine? - Spendensammelaktionen
 		- ATLAS 2000 Euro/ Bricklink 
 - Details - Legende dazu bauen 
+- Glasfaser/Projektoren meistens nicht dunkel
+- In der Aufbau situation - Redezeit - Leuchtender stein
+	- Interaktiv - Lego bauen
+- Anspruch an Lego Modelle - 
+- Wo entsteht der Anreiz das mit Lego zu bauen. 
+- 3D modelle
+- Jugendliche sind eine sehr anspruchsvolle Gruppe
+	- Anleitung, Kostenfaktor, Idee wie man einen Tag darum gestallten kann.
+- Neathen- mini LHC modelle - sehr Datei versessen
+	- Schwerkraft beim ATLAS bauen ein problem
+- Lego modele generieren
+- Zielgruppe -
+	- Bei Lego Modellen kommen die Leute
+	- Museen, Schulen, Institute - Die hätten gerne die Modelle aber brauchen ein Mint-Program 
+- CERN opendays - ein Model haben? 
+	- Workshops hier nicht gut geeignet - Leute wollen schnell durch
+- Kein Geld - 
+	-  Testbau - Institut bezahlt - Dauerhafter Nutzen
+- Auf keinen Fall Lego sagen, wenn man bluebrixx nutzt 
+	- Wir nutzen Lego steine, aber es ist kein Lego project
+	- Nicht mehr so gerne Projekte
+- Ein Institut - Bricklink - Kompliziert normalerweise mehrere Rechnungen
+- Knapp uber 20 Mo
