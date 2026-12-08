@@ -18,6 +18,7 @@
 - Präsenzübung7: - Vorzeichen konvention M = $\phi_3/-\phi_2$
 		- sollte ich auch zeigen, warum die Linsen diesen Abstand haben müssen?
 - Übung7 Lösung enthält einen fehler (1/n fehlt) in der Mathematiker lösung bei 15d)
+	- 2mal die Aufgabe 15
 
 - [[2. Übung Optik WS2026-27]]
 - [[3. Übung Optik WS2026-27]]
