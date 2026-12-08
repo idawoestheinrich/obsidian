@@ -35,7 +35,9 @@ Ask about uncertainties, look at coordinates of the plots
 	- [x] Test for every measurement if it stays the same an what the difference is
 - [ ] SBT meeting: Wie machen wir das mit der Bewegung von dem Container? Turm verwenden?  - wo ist die laffete
 - [ ] DPG 2027
-	- [ ] Abstract heute - verfassen und mit Johel korrdinieren - SHiP sbt overview talk
+	- [ ] Abstract  bis 15.Dezember  - verfassen und mit Johel korrdinieren - SHiP sbt overview talk
+	- [ ] DPG Kostenbeantragen
+	- [ ] Reservieren
 	- [ ] Heraus Stiftung 
 	- [ ] Frauenförderung 
 	- [ ] HUG https://www.hug-berlin.de
@@ -56,10 +58,6 @@ Ask about uncertainties, look at coordinates of the plots
 - [x] Heiko nach Termin für die Besprechung des Zwischenstands fragen
 - [ ] Design a Quality Control for glued WOMs?
 - [ ] Webinterface
-- [ ] DPG
-	- [ ] DPG Kostenbeantragen
-	- [ ] Reservieren
-	- [ ] Abstract DPG Tagung bis 15.Dezember 
 - [ ] Video Skript Schreiben und wegschicken
 - [ ] CERN workshop material hochladen im wiki
 	- [ ] CERN Workshop 7.-9. Klasse Europaproject - Girls Day
