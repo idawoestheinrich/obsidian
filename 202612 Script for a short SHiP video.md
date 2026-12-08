@@ -33,6 +33,10 @@ By producing enormous numbers of particles and looking for extremely rare decays
 Together, these approaches give us a much broader picture of the universe."
 **Visuals:** LHC collision animation contrasted with SHiP's fixed-target concept. Show two complementary regions of a conceptual physics landscape being explored.
 
+"The next generation of particle physics is already being planned, including CERN's proposed Future Circular Collider, the FCC.
+But we don't have to wait until the 2040s to explore new physics.
+SHiP can open a new window much sooner. Its discoveries – or even its constraints on possible new particles – could guide future research, help refine theoretical models and inform the design and priorities of next-generation experiments.
+SHiP is not just an experiment for today. It can help prepare the physics programme of tomorrow."
 ### Scene 5 – More than hidden particles (1:35–1:50)
 **Voice-over:**
 "And there is more.
@@ -59,3 +63,16 @@ What is dark matter? We know it exists because of its gravitational effects on g
 And what drove the rapid expansion of the early universe? Understanding cosmic inflation could help us uncover how the universe began evolving into the cosmos we see today.
 These are not just unanswered questions. They are clues that our picture of nature is incomplete.
 And SHiP is designed to explore some of the missing pieces."
+
+### Scene 5 – The opportunity (1:55–2:15)
+**Voice-over:**
+"We have the technology, the scientific questions and an opportunity to explore a largely unknown part of nature.
+SHiP brings together a unique scientific programme with the potential to change our understanding of the universe.
+The next great discovery might not come from looking at the highest energies – but from looking where nobody has looked before.
+SHiP. Opening a new window into the universe."
+
+**Visuals:** Dramatic detector animation, expanding into the universe. End with the SHiP logo and CERN branding.
+
+> "The future of particle physics is not just about building bigger machines. It is about asking the right questions, exploring new possibilities and making discoveries that shape what comes next.
+> SHiP gives us the opportunity to do exactly that.
+> **Let's not wait for the future to discover something new. Let's start looking now.**"
