@@ -37,7 +37,10 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] HUG https://www.hug-berlin.de
 - [x] Spandan (Spondon) testbeam-analysis und 3 Datensätze schicken, Fairhurst thesis 
 - [ ] Nichols email an Daniel Weiterleiten
-- [ ] 2mm WOMs coaten
+- [ ] Aging tests - 
+	- [ ] WOMs 
+	- [ ] 3mm WOM zweimal mit 150mm/min 
+	- [ ] 2mm WOMs coaten
 - [ ] Zusätzliche kurzfristige Tätigkeit melden 2x
 - [ ] Do the tutorial on aegir  https://indico.cern.ch/event/1730912/sessions/687277/#20261021 
 - [x] Stundenabrechnung für die letzten zwei Monate machen
