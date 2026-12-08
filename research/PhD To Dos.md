@@ -33,9 +33,12 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] Readmes auf Gitlab Erklärungen zu den Bildern
 - [x] Normalised measurements to the mean of the first row (not always)
 	- [x] Test for every measurement if it stays the same an what the difference is
-- [ ] SBT meeting: Wie machen wir das mit der Bewegung von dem Container? Turm verwenden?  - wo ist die laffete
+- [ ] SBT meeting 08.12.26: 
+	- [ ] Wie machen wir das mit der Bewegung von dem Container? Turm verwenden?  - wo ist die laffete
+	- [ ] Was soll ich bei der DPG erzählen  -SBT overview talk -
 - [ ] DPG 2027
-	- [ ] Abstract  bis 15.Dezember  - verfassen und mit Johel korrdinieren - SHiP sbt overview talk
+	- [ ] Abstract  bis 15.Dezember  - verfassen und 
+	- [x] mit Johel korrdinieren - SHiP sbt overview talk
 	- [ ] DPG Kostenbeantragen
 	- [ ] Reservieren
 	- [ ] Heraus Stiftung 
@@ -58,7 +61,9 @@ Ask about uncertainties, look at coordinates of the plots
 - [x] Heiko nach Termin für die Besprechung des Zwischenstands fragen
 - [ ] Design a Quality Control for glued WOMs?
 - [ ] Webinterface
-- [ ] Video Skript Schreiben und wegschicken
+- [ ] Video Skript 
+	- [x] Schreiben
+	- [ ] Wegschicken
 - [ ] CERN workshop material hochladen im wiki
 	- [ ] CERN Workshop 7.-9. Klasse Europaproject - Girls Day
 		- Fokus auf CERN als Europaproject 
