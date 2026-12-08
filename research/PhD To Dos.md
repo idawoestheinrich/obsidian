@@ -35,7 +35,7 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] Test for every measurement if it stays the same an what the difference is
 - [ ] SBT meeting: Wie machen wir das mit der Bewegung von dem Container? Turm verwenden?  - wo ist die laffete
 - [ ] DPG 2027
-	- [ ] Abstract
+	- [ ] Abstract heute - verfassen und mit Johel korrdinieren - SHiP sbt overview talk
 	- [ ] Heraus Stiftung 
 	- [ ] Frauenförderung 
 	- [ ] HUG https://www.hug-berlin.de
