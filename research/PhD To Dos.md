@@ -31,8 +31,8 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] Git SBT wiki und readmes
 - [ ] Git für SHiP outreach
 	- [ ] Readmes auf Gitlab Erklärungen zu den Bildern
-- [ ] Normalised measurements to the mean of the first row (not always)
-	- [ ] Test for every measurement if it stays the same an what the difference is
+- [x] Normalised measurements to the mean of the first row (not always)
+	- [x] Test for every measurement if it stays the same an what the difference is
 - [ ] SBT meeting: Wie machen wir das mit der Bewegung von dem Container? Turm verwenden?  - wo ist die laffete
 - [ ] DPG 2027
 	- [ ] Abstract heute - verfassen und mit Johel korrdinieren - SHiP sbt overview talk
@@ -41,14 +41,7 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] HUG https://www.hug-berlin.de
 - [ ] Wir brauchen Social Media/Redit/
 - [x] Spandan (Spondon) testbeam-analysis und 3 Datensätze schicken, Fairhurst thesis 
-- [ ] Nichols email an Daniel Weiterleiten
-- [ ] Aging tests - 
-	- [ ] WOMs 
-	- [ ] 3mm WOM zweimal mit 150mm/min 
-	- [ ] 2mm WOMs coaten
-	- [ ] Einlage in die Klimakammer konzepieren - 
-		- [ ] Maik schreiben
-	- [ ] Farbe neu mischen - Constantin fragen  - lutz.pospisil@chemie.hu-berlin.de
+- [x] Nichols email an Daniel Weiterleiten
 - [ ] Zusätzliche kurzfristige Tätigkeit melden 2x
 - [ ] Do the tutorial on aegir  https://indico.cern.ch/event/1730912/sessions/687277/#20261021 
 - [ ] Digitalisierung in Aegir - https://indico.cern.ch/event/1754218/contributions/7381989/attachments/3387006/6084267/SHiPReco_CM_261123.pdf
@@ -77,6 +70,13 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] Powerpoint presentations or PDFs!
 	- [ ] Set deadlines 
 ### In Lab
+- [ ] Aging tests - 
+	- [ ] WOMs 
+	- [ ] 3mm WOM zweimal mit 150mm/min 
+	- [ ] 2mm WOMs coaten
+	- [ ] Einlage in die Klimakammer konzepieren - 
+		- [ ] Maik schreiben
+	- [ ] Farbe neu mischen - Constantin fragen  - lutz.pospisil@chemie.hu-berlin.de
 - [ ] Repeat the Measurements with different holding rings
 - [ ] Notausschalter 
 	- [ ] Kameras
