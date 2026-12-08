@@ -56,20 +56,29 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] Jeder WOM hat 8 Kanäle
 	- [ ] Mark mal fragen was er braucht - files - Magnus Dominik einladen 
 - [x] Stundenabrechnung für die letzten zwei Monate machen
-
 - [x] How big is the fraction of secondary photons detected by the sipm 
 - [ ] How does the theoretical tickness compare to the real one
 - [ ] Fit the drop with simulation
-- [ ] Repeat the Measurements with different holding rings
 - [x] Heiko nach Termin für die Besprechung des Zwischenstands fragen
 - [ ] Design a Quality Control for glued WOMs?
-- [ ] Notausschalter 
-	- [ ] Kameras
 - [ ] Webinterface
 - [ ] DPG
 	- [ ] DPG Kostenbeantragen
 	- [ ] Reservieren
 	- [ ] Abstract DPG Tagung bis 15.Dezember 
+- [ ] Video Skript Schreiben und wegschicken
+- [ ] CERN workshop material hochladen im wiki
+	- [ ] CERN Workshop 7.-9. Klasse Europaproject - Girls Day
+		- Fokus auf CERN als Europaproject 
+		- 90-120 min workshop / neue seite anlegen
+		- Dann Carmen Richter schreiben
+- [ ] Think of a better way to do documentation!
+	- [ ] Powerpoint presentations or PDFs!
+	- [ ] Set deadlines 
+### In Lab
+- [ ] Repeat the Measurements with different holding rings
+- [ ] Notausschalter 
+	- [ ] Kameras
 
 - [x] Maik nach der Aufbewahrungsplatte fragen
 - [x] Reisekostenabrechnung Kollaborationsmeeting
@@ -81,12 +90,7 @@ Ask about uncertainties, look at coordinates of the plots
 - [ ] Liste mit Sachen die fehlen/Folie anbringen
 - [x] Ratio entfernen / wieder ersetzen - SiPMin_in vielleicht in Ref_in umbenennen und Trans_in
 - [x] Thickness of the dye on the y- axis - Heiko Schicken
-- [ ] Video Skript Schreiben und wegschicken
-- [ ] CERN workshop material hochladen im wiki
-	- [ ] CERN Workshop 7.-9. Klasse Europaproject - Girls Day
-		- Fokus auf CERN als Europaproject 
-		- 90-120 min workshop / neue seite anlegen
-		- Dann Carmen Richter schreiben
+
 - [x] Upload Timons Rechnungen 
 - [x] Check if the transmission is saturated - Probably yes
 	- [x] Find a solution/Tape? Frischhalte folie 
@@ -100,9 +104,7 @@ Ask about uncertainties, look at coordinates of the plots
 		- [x] Outreach
 - [x] Redo the analysis of Julians measurements
 	- [ ] Perform measurements with Glycerol and without Glycerol
-- [ ] Think of a better way to do documentation!
-	- [ ] Powerpoint presentations or PDFs!
-	- [ ] Set deadlines 
+
 - [x] CAD files für Dip Coating? 
 - [x] Masterclass Training schreiben Termine- 
 - [x] Look for a better Chair for Home Office - Maybe a Camera
@@ -110,12 +112,12 @@ Ask about uncertainties, look at coordinates of the plots
 - [x] Bestellung für den Temperatur stabilisierten PCB
  
 Till end of October: 
-- [x] Matei fragen ob wir ALP zerfälle im neuen Framework 
+- [ ] Matei fragen ob wir ALP zerfälle im neuen Framework 
 	- LEPTO -DIS? Wirkungsquerschnitt steigt mit $1/q^2$ es sollten viel mehr scattering geben, der nicht tiefineleastisch ist. Resonate Production der Formfaktor bei $q^2 = 0$ ist 1- der integrierete wirkungsquerschnitt kann nicht divergieren 
 	- besorgt über den teil der nicht drin ist 
 	- Was macht das Hadronische System im Endzustand
 
-- [ ] Bring Code (and setup till end of October) to an end: 
+- [ ] Bring Code (and setup till end of December) to an end: 
 	- [x] Test different WOMs form Freiburg 
 		- [ ] and send it back
 	- [x] normalize Measurements to mean of the first row 
@@ -132,8 +134,7 @@ Till end of October:
 			- [x] Check if this was done correctly
 		- [ ] Kalibrierung des PMTs und der SiPMs
 14.09.2026 
-
-- [ ] Correct 4-Cell Prototype Paper
+- [x] Correct 4-Cell Prototype Paper
 - [ ] Prepare Teaching Optic Tutorien
 	- [x] 1. Übung
 	- [x] [[2. Übung Optik WS2026-27]]
@@ -154,7 +155,6 @@ Till end of October:
 	- [x] IPPOG
 	- [x] CERN website
 	- [x] article
-	- [ ] 
 - Jakobs Arbeit mit PMMA slides sollte wiederholt werden - 
 	- [x] Von wem wurde das Spektrometer verwendet? - nicht in Jakobs Arbeit - PerkinElmer Lambda 950 spectrometer used in UV-Vis-NIR spectroscopy in the the SALSA Application lab at the HU which is supervised by Dr. Thomas Schmid
 	- [x] Haben wir noch unbeschichtete PMMA slides? 
@@ -185,7 +185,7 @@ Quality Control and WOMs:
 
 - [x] Maik - dichte abdeckung für den PMT?
 - [x] Heiko über Matthias Erfahrung mit [[FPGA chips]] berichten
-- [ ]  Webinterface
+
 
 
 ALPs
