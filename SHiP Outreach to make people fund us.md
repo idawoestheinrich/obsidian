@@ -3,7 +3,7 @@
 - We have NO money 
 ### Potential parts of the solution
 - A video that summarizes what SHiP does and why its interesting for funders to show - 
-- Ask CERN to help us? 
+- Ask CERN to help us? - already reached out to Corinne PRALAVORIO
 - Active social media content **- but without money or time? 🫠**
 - **Solution: get Master or Bachelor Students to work for us** 
 	- Easy if its students studying physics for teaching 
