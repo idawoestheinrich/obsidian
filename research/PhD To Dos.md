@@ -39,6 +39,7 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] Heraus Stiftung 
 	- [ ] Frauenförderung 
 	- [ ] HUG https://www.hug-berlin.de
+- [ ] Wir brauchen Social Media/Redit/
 - [x] Spandan (Spondon) testbeam-analysis und 3 Datensätze schicken, Fairhurst thesis 
 - [ ] Nichols email an Daniel Weiterleiten
 - [ ] Aging tests - 
