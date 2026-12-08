@@ -105,30 +105,23 @@ Something must have tipped the balance.
 **VISUAL: A set of scales. Matter and antimatter are initially balanced. Then the matter side becomes very slightly heavier.**
 
 Physicists call this the matter–antimatter asymmetry.
-
 The idea is that, somehow, the early universe ended up with just a little more matter than antimatter.
-
 And that tiny difference was incredibly important.
-
 Because when most of the matter and antimatter annihilated, there was a little bit of matter left over.
 
 **VISUAL: Hundreds of red and blue particles disappear in pairs. A few blue particles remain.**
-
 Those leftover particles became the building blocks of everything we see today.
-
 You. Me. The Earth. The stars.
 
 But here's the problem.
-
 The tiny preference for matter that we can explain with known physics is not nearly enough to account for all the matter in the universe.
-
 Something is missing.
 
 And that's where our mystery begins.
 
 ## **5. ENTER THE WITCH! (4:20–6:10)**
 
-**VISUAL: Mysterious music. A witch appears, holding a magic wand or stirring a bubbling potion.**
+**VISUAL: Mysterious music. A witch appears or stirring a bubbling potion.**
 
 What if there was something in the early universe that gave matter an extra advantage?
 
@@ -137,19 +130,16 @@ Let's call it… the Witch!
 **VISUAL: Witch appears next to Claudia and AntiClaudia.**
 
 Imagine the Witch had a special power.
-
 She could take particles and antiparticles and put them into a magical process that occasionally produced a little more matter than antimatter.
 
-**VISUAL: Witch puts equal amounts of matter and antimatter into a magical machine or cauldron. A few extra matter particles come out.**
+**VISUAL: Witch puts equal amounts of matter and antimatter into a magical cauldron. A few extra matter particles come out.**
 
 And here's the important part: she doesn't need to create a huge amount of extra matter in one go.
-
 Even a tiny imbalance can make an enormous difference.
 
 **VISUAL: Repeat the process several times. Each round leaves a few extra matter particles. The leftover particles accumulate.**
 
 A little extra matter here.
-
 A little extra matter there.
 
 And after many, many processes, we end up with enough matter to build the universe!
@@ -165,10 +155,9 @@ A new particle, or a new physical process, that could explain why matter and ant
 One possibility is that certain heavy particles existed in the early universe and decayed in a way that produced slightly more matter than antimatter.
 
 This is one of the ideas explored in theories of baryogenesis.
-
 Another related idea is called leptogenesis, where an imbalance involving particles called leptons could eventually lead to the matter excess we observe.
 
-**VISUAL: Witch holds a magic wand. Claudia turns into AntiClaudia, then back again. A new mysterious particle appears.**
+**VISUAL: Witch holds a magic wand. Claudia turns into AntiClaudia, then back again. A new mysterious particle appears. - not sure maybe better zoom into the witches pod and show particles turning**
 
 But whatever the mechanism was, it would need to follow some special rules.
 
@@ -189,7 +178,6 @@ There's another twist to our story.
 The early universe was incredibly hot.
 
 And whatever mechanism created the matter excess may only have worked under those extreme conditions.
-
 As the universe expanded and cooled, the Witch might have lost her powers.
 
 **VISUAL: Witch's magic wand fades. She disappears into the shadows.**
@@ -202,16 +190,13 @@ They build enormous detectors and powerful experiments to look for new particles
 
 **VISUAL: Footage or images of CERN, ATLAS, CMS and other relevant experiments.**
 
-Experiments like ATLAS and CMS at CERN investigate the fundamental building blocks of matter.
-
+Experiments like ATLAS, CMS and LHCb at CERN investigate the fundamental building blocks of matter.
 Other experiments study the properties of particles such as neutrinos, or look for extremely rare processes that could reveal new physics.
 
 And perhaps one of these experiments will uncover a clue about our mysterious Witch.
 
 Maybe she's hiding in a particle we haven't discovered yet.
-
 Maybe she's connected to neutrinos.
-
 Or maybe she is something we haven't even thought of!
 
 ## **7. CONCLUSION: THE HUNT FOR THE WITCH (7:10–7:50)**
@@ -219,33 +204,26 @@ Or maybe she is something we haven't even thought of!
 **VISUAL: Presenter back on screen, with Claudia and AntiClaudia.**
 
 So, what have we learned?
-
 The early universe should have produced matter and antimatter in almost equal amounts.
-
 But somehow, matter ended up winning.
 
 And without that tiny advantage, there might be no stars, no planets, and no people asking where all the antimatter went.
-
 We know that nature treats matter and antimatter slightly differently.
 
 But the differences we know about cannot explain the whole story.
 
 Something is missing.
-
 Something that gave matter its advantage.
-
 Something we haven't discovered yet.
-
 **VISUAL: Witch's silhouette appears in the background. A magnifying glass zooms in.**
-
 So, particle physicists are still hunting for the Witch!
+
+
 
 **VISUAL: Claudia and AntiClaudia appear again.**
 
 And remember…
-
 Whatever you do…
-
 **VISUAL: They slowly approach each other.**
 
 Don't shake hands with your anti-self.
