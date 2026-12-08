@@ -25,11 +25,15 @@ Ask about uncertainties, look at coordinates of the plots
 ### Notes
 - Maik ist auf unbestimmte Zeit nicht mehr da. 
 - Bescheid sagen, dass man im Chemielabor arbeitet
+- Fellow SHiP at CERN after phd? 
 - [x] Git befülllen 
 - [x] Git SBT plannen 
 	- [ ] Git SBT wiki und readmes
+- [ ] Git für SHiP outreach
+	- [ ] Readmes auf Gitlab Erklärungen zu den Bildern
 - [ ] Normalised measurements to the mean of the first row (not always)
 	- [ ] Test for every measurement if it stays the same an what the difference is
+- [ ] SBT meeting: Wie machen wir das mit der Bewegung von dem Container? Turm verwenden?  - wo ist die laffete
 - [ ] DPG 2027
 	- [ ] Abstract
 	- [ ] Heraus Stiftung 
@@ -41,28 +45,37 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] WOMs 
 	- [ ] 3mm WOM zweimal mit 150mm/min 
 	- [ ] 2mm WOMs coaten
+	- [ ] Einlage in die Klimakammer konzepieren - 
+		- [ ] Maik schreiben
+	- [ ] Farbe neu mischen - Constantin fragen  - lutz.pospisil@chemie.hu-berlin.de
 - [ ] Zusätzliche kurzfristige Tätigkeit melden 2x
 - [ ] Do the tutorial on aegir  https://indico.cern.ch/event/1730912/sessions/687277/#20261021 
+- [ ] Digitalisierung in Aegir - https://indico.cern.ch/event/1754218/contributions/7381989/attachments/3387006/6084267/SHiPReco_CM_261123.pdf
+	- [ ] Schaffen wir es mit dem neuen Framework zu den TDRs so weit zu sein Fairship zu rekonstruieren
+	- [ ] Vorläufige Dummy für die WOM Antwort - beide WOMs sehen genau das selber -
+	- [ ] Jeder WOM hat 8 Kanäle
+	- [ ] Mark mal fragen was er braucht - files - Magnus Dominik einladen 
 - [x] Stundenabrechnung für die letzten zwei Monate machen
-- Fellow SHiP at CERN after phd? 
+
 - [x] How big is the fraction of secondary photons detected by the sipm 
 - [ ] How does the theoretical tickness compare to the real one
+- [ ] Fit the drop with simulation
+- [ ] Repeat the Measurements with different holding rings
 - [x] Heiko nach Termin für die Besprechung des Zwischenstands fragen
 - [ ] Design a Quality Control for glued WOMs?
 - [ ] Notausschalter 
 	- [ ] Kameras
 - [ ] Webinterface
-- [ ] Digitalisierung in Aegir - https://indico.cern.ch/event/1754218/contributions/7381989/attachments/3387006/6084267/SHiPReco_CM_261123.pdf
-	- [ ] Vorläufige Dummy für die WOM Antwort - beide WOMs sehen genau das selber -
-	- [ ] Jeder WOM hat 8 Kanäle
-	- [ ] Mark mal fragen was er braucht - files - Magnus Dominik einladen 
+- [ ] DPG
+	- [ ] DPG Kostenbeantragen
+	- [ ] Reservieren
+	- [ ] Abstract DPG Tagung bis 15.Dezember 
+
 - [x] Maik nach der Aufbewahrungsplatte fragen
-- [ ] Git für SHiP outreach
-	- [ ] Readmes auf Gitlab Erklärungen zu den Bildern
 - [x] Reisekostenabrechnung Kollaborationsmeeting
 - [ ] Welche pipette könnten wir verwenden?
 - [ ] Fluorescence der Farbe regelmäßig testen?
-- [ ] Abstract DPG Tagung bis 15.Dezember 
+
 - [x] Target links in den Abbildung 
 - [x] Messung mit der LED Intensität über die Amplitude der Photomultiplier
 - [ ] Liste mit Sachen die fehlen/Folie anbringen
@@ -92,7 +105,7 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] Set deadlines 
 - [x] CAD files für Dip Coating? 
 - [x] Masterclass Training schreiben Termine- 
-- [ ] Look for a better Chair for Home Office - Maybe a Camera
+- [x] Look for a better Chair for Home Office - Maybe a Camera
 - [x] Mit Hannes über die Edge Scans sprechen [link](https://docs.google.com/spreadsheets/d/14WBc94nIWAsXT4Mvu4Kdt2nMca36CPRMcNudUHGi6Gg/edit?pli=1&gid=1182448093#gid=1182448093) Zeile 183 ff
 - [x] Bestellung für den Temperatur stabilisierten PCB
  

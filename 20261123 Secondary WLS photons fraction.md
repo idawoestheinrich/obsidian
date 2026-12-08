@@ -35,5 +35,5 @@ $$ 0.7328 \cdot 0.625 = 4.5\%$$ secondary photons potentially hit the second dye
 Assuming both layers are 13$\mu m$ thick
 $$= 0.7328$$
 Assuming that this light hits the second layer then 
-$$ 0.7328 \cdot 0.625 = 4.5\%$$ secondary photons potentially hit the second dye layer 
+$$ 0.7328 \cdot 0.625 = 4.5\%$$ secondary photons potentially hit the SiPM 
 
