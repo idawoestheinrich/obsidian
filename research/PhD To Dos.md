@@ -35,7 +35,8 @@ Ask about uncertainties, look at coordinates of the plots
 	- [x] Test for every measurement if it stays the same an what the difference is
 - [ ] SBT meeting 08.12.26: 
 	- [ ] Wie machen wir das mit der Bewegung von dem Container? Turm verwenden?  - wo ist die laffete
-	- [ ] Was soll ich bei der DPG erzählen  -SBT overview talk -
+	- [ ] Was soll ich bei der DPG erzählen  -SBT overview talk 
+		- [ ] 
 - [ ] DPG 2027
 	- [ ] Abstract  bis 15.Dezember  - verfassen und 
 	- [x] mit Johel korrdinieren - SHiP sbt overview talk
