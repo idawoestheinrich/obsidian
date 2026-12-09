@@ -29,7 +29,7 @@
 	- Christians Spiel
 	- Matter - Antimatter - Video 
 	- Website
-	- Proton Jurney 
+	- Proton Journey 
 	- VR Anwendung 
 	- Interviews - noch nicht geschnitten
 	- Ein paar Grafiks - sea cucumber mascotchen?
