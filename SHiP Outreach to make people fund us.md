@@ -17,7 +17,7 @@
 		Vorsitzender: **Prof. Dr. Klaus Obermayer, TU Berlin,**
 		Fak. IV, Sekr. MAR 5-6
 		Stellv. Vors.: Prof. Dr. Richard Kempter, HU Berlin
-	- Der GD des Instituts für Medienwissenschaften ist auch Mitglied des IfP, Weil der mal physik studiert hat und gerade den Outreach macht für das CSMB - den um Unterstützung bitten
+	- Der GD des Instituts für Medienwissenschaften ist auch Mitglied des IfP, Weil der mal physik studiert hat und gerade den Outreach macht für das CSMB - den um Unterstützung bitten? - 
 		![[Pasted image 20261208134425.png]]
 			
 	 Bei der UDK gibt es im Studiengang   „Gesellschafts- und Wirtschaftskommunikation“. das Modul **Kommunikationsprojekt**. 
