@@ -2,12 +2,13 @@
 - We don't have much time
 - We have NO money 
 ### Potential parts of the solution
-- A video that summarizes what SHiP does and why its interesting for funders to show - 
+- A video that summarizes what SHiP does and why its interesting for funders to show - current status: **Planing a Meeting to make a skript**
 - Ask CERN to help us? - already reached out to Corinne PRALAVORIO
-- Active social media content **- but without money or time? 🫠**
+- Active Social Media content **- but without money or time? 🫠**
 - **Solution: get Master or Bachelor Students to work for us** 
 	- Easy if its students studying physics for teaching 
-		- Heiko could be the first supervisor 
+		- Heiko could be the first supervisor ? 
+		- Didaktik- fragen : ist das thema geeignet? - B. Priemer
 		- [x] Ask Ulli about the minecraft project Idea they had
 	- A bit harder: Get someone from a different direction:
 	- **Masterarbeiten für Wissenschaftsmanagment** an der TU: [https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/wissenschaftsmanagement-m-sc](https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/wissenschaftsmanagement-m-sc)
@@ -31,7 +32,7 @@
 
 - https://www.hu-berlin.de/studium/im-studium/studienorganisation/projekttutorien Projekttutorien im Sommersemester 2027
 	- Bewerbungsfrist: 11. Januar 2027
-	- Problem: Forschungsauftrag eines*einer Hochschullehrenden oder Wissenschaftlers*Wissenschaftlerin ist **_nicht wünschenswert_**, da die eigenständige Planung und Durchführung des Projektes in der Verantwortung der Studierenden liegen soll.*
+	- Problem: Forschungsauftrag eine s*einer Hochschullehrenden oder Wissenschaftlers *Wissenschaftlerin ist **_nicht wünschenswert_**, da die eigenständige Planung und Durchführung des Projektes in der Verantwortung der Studierenden liegen soll.*
 
 
 - Nicht für uns relevant aber vielleicht für mich: Wissenschaftskommunikationsprogramm Potsdam: https://www.uni-potsdam.de/de/pogs/weiterbilden/academy-for-postdoctoral-career-development/wissenschaftskommunikation - von natalie.williams@uni-potsdam.de
