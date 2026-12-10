@@ -26,8 +26,8 @@
 
 		Wir stellen das Briefing in unsere Projektbörse und sobald sich ein Team dafür interessiert, wird es mit Ihnen in Kontakt treten. Das Team wird dann als Prüfungsleistung eine Lösung für das von Ihnen definierte Problem erarbeiten — von der Analyse über die Strategieentwicklung bis hin zur Konzeption ganz konkreter Maßnahmen.
 			- https://wirtschaftskommunikation.htw-berlin.de/bachelor/kommunikationsprojekt#:~:text=Ihr%20Unternehmen%20möchte%20studentische%20Projekte%20unterstützen%3F%20Alles%2C,wird%20es%20mit%20Ihnen%20in%20Kontakt%20treten
-			
-
+	- https://www.berlin-university-alliance.de/commitments/knowledge-exchange/laboratories/Project-Sci_Comm/index.html
+## Not as promissing 
 - Praxisphase von Druck- und Medientechnik (B-DMT) und Screen Based Media (B-SBM) könnte interessant sein ,aber ich weiß nicht ob wir die Studi qualifiziert betreuen können. https://www.bht-berlin.de/104#:~:text=Die%20Studierenden%20übernehmen%20Aufgaben%20aus%20den%20Bereichen,vorab%20mit%20der%20Teilnahme%20an%20der%20Informationsveranstaltung
 
 - https://www.hu-berlin.de/studium/im-studium/studienorganisation/projekttutorien Projekttutorien im Sommersemester 2027
