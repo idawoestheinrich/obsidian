@@ -2,7 +2,7 @@
 	- Zu komplex am Anfang
 	- Einige Details sind nicht richtig
 	- Detektor bauen - vom Proton beam 
-	- Motivation 
+		- Physik Motivation  
 	- Visuelle umsetzung der Upgrates (WOM coating mischen)
 	- Ton optimieren (wie hört sich SHiP an)
 - Kurze Beiträge 10s

@@ -60,10 +60,10 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] Abschicken
 - [ ] Do the tutorial on aegir  https://indico.cern.ch/event/1730912/sessions/687277/#20261021 
 - [ ] Digitalisierung in Aegir - https://indico.cern.ch/event/1754218/contributions/7381989/attachments/3387006/6084267/SHiPReco_CM_261123.pdf
-	- [ ] Schaffen wir es mit dem neuen Framework zu den TDRs so weit zu sein Fairship zu rekonstruieren
-	- [ ] Vorläufige Dummy für die WOM Antwort - beide WOMs sehen genau das selber -
+	- [ ] Schaffen wir es mit dem neuen Framework zu den TDRs so weit zu sein Fairship zu rekonstruieren - **Ja!**
+	- [ ] Vorläufige Dummy Digitalisierung für die WOM Antwort - beide WOMs sehen genau das selbe -
 	- [ ] Jeder WOM hat 8 Kanäle
-	- [ ] Mark mal fragen was er braucht - files - Magnus Dominik einladen 
+	- [x] Mark mal fragen was er braucht - files - Magnus Dominik einladen 
 - [x] Stundenabrechnung für die letzten zwei Monate machen
 - [x] How big is the fraction of secondary photons detected by the sipm 
 - [ ] How does the theoretical tickness compare to the real one
