@@ -7,11 +7,23 @@
 - Vorstand der DPG - President - Stellvertreter 
 - Ende des Semesters - zusammen mit den Lise-Meither-Preisn
 	- Sektempfang 
-- Bachelorabschlüsse Physik 33 - 10 - Masterstudis 
+- Bachelorabschlüsse Physik 39 - Masterstudis -43 - Lehramt Kernfach 3-4 +3, Optical Science 4-5, IMPler 23. 
+	- IMPLer - Frau Newton 
 	- Anmeldung - 
 	- Academicus dies 
 - Mathematik Abschluss - 25.06.2027 - Konferenzraum 119
-	- Prüfungsamt bitten darauf hinzuweisen 
+	- Prüfungsamt bitten darauf hinzuweisen/Flyer verteilen
 	- Einladung ausgeben - mit QR Code 
-	- Dienstag - Ab 15:15 der erste Dienstag im Juni 
-	- Grillen 
+	- Dienstag - Ab 15:15 der erste Dienstag im Juni, Gertsen und Mopsumfeld
+	- Grillen - FreiBier/Getränke posten im Institutshaushalt? Förderverein
+		- Zusätzich firmen/ Brezeln und Bier 
+	- Programmpunkt: Big Band anfragen?  
+	- 77 000 Euro Deckungring für Verteilungen Außerhalb von Fixkosten 
+	- 45 min Talk? Event 
+- TU anfragen, was die da so ausgeben - Max - 
+	- **TU nach Kosten fragen**
+	- Roben/Hütte - Stückpreis 3 Euro 
+	- Thermosbecher/Biergläser
+	- HU Institut für Physik 
+	- Förderverein 
+- Organisationsteam 
