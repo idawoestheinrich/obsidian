@@ -1,0 +1,17 @@
+- DPG Studienpreise - Vorgeschlagen von den Unis 
+	- An den jeweiligen Unis
+	- Berliner Promotionspreis, Studienpreis, Schülerpreis
+	- Letztes Jahr PTB - Anna von Helmholtz Gebäude - Campus von der TU
+	- Veranstaltungen reduzieren
+		- DPG, Physikalische Gesellschaft zu Berlin gab es zu erst
+- Vorstand der DPG - President - Stellvertreter 
+- Ende des Semesters - zusammen mit den Lise-Meither-Preisn
+	- Sektempfang 
+- Bachelorabschlüsse Physik 33 - 10 - Masterstudis 
+	- Anmeldung - 
+	- Academicus dies 
+- Mathematik Abschluss - 25.06.2027 - Konferenzraum 119
+	- Prüfungsamt bitten darauf hinzuweisen 
+	- Einladung ausgeben - mit QR Code 
+	- Dienstag - Ab 15:15 der erste Dienstag im Juni 
+	- Grillen 
