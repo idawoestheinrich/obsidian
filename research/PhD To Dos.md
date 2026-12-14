@@ -53,12 +53,17 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] HUG https://www.hug-berlin.de
 - [ ] Wir brauchen Social Media/Redit/
 	- [x] Email an CERN
-	- [ ] Masterstudis?
+	- [x] Masterstudis?
+	- Die CERN-Kommunikationsabteilung dabei helfen, die physikalischen Hintergründe, die Entwicklungen, Meilensteine usw. Ihres Experiments zu vermitteln.
+	- Anfang 2027 ein Treffen mit unseren Kollegen aus dem Bereich Social Media und einigen Ihrer Kollegen organisieren. 
+		- Weitere Kollegen von SHiP einladen? (zum Beispiel den Spokes Person?)
+
+Übersetzt mit DeepL.com (kostenlose Version)
 - [x] Spandan (Spondon) testbeam-analysis und 3 Datensätze schicken, Fairhurst thesis 
 - [x] Nichols email an Daniel Weiterleiten
-- [ ] Zusätzliche kurzfristige Tätigkeit melden 2x
-	- [ ] Ausfüllen
-	- [ ] Abschicken
+- [x] Zusätzliche kurzfristige Tätigkeit melden 2x
+	- [x] Ausfüllen
+	- [x] Abschicken
 - [ ] Do the tutorial on aegir  https://indico.cern.ch/event/1730912/sessions/687277/#20261021 
 - [ ] Digitalisierung in Aegir - https://indico.cern.ch/event/1754218/contributions/7381989/attachments/3387006/6084267/SHiPReco_CM_261123.pdf
 	- [ ] Schaffen wir es mit dem neuen Framework zu den TDRs so weit zu sein Fairship zu rekonstruieren - **Ja!**

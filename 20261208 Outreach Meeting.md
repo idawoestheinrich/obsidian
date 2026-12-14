@@ -40,15 +40,5 @@
 	- How is an experiment developed?
 	- mehr details erklären - unterschiedliche personen/institute
 
-Sehr geehrter Herr Priemer,
-
-wir überlegen ,ein Projekt im Bereich Wissenschaftskommunikation und Physikdidaktik aufzubauen – beispielsweise zur Entwicklung von Social-Media-Inhalten, digitalen Lernmaterialien oder einer SHiP Masterclass für Schülerinnen und Schüler. Daher wollte ich mich erkundigen, ob es grundsätzlich denkbar wäre, in Zusammenarbeit mit Ihrem Fachbereich Bachelor- oder Masterarbeiten rund um das SHiP-Experiment anzubieten.
-[SHiP]( https://ship.cern)(Search for Hidden Particles) ist ein geplantes Teilchenphysikexperiment am CERN, das nach bislang unentdeckten Teilchen und möglichen Hinweisen auf neue Physik jenseits des Standardmodells sucht. Als internationales Forschungsprojekt bietet SHiP vielfältige Anknüpfungspunkte für Wissenschaftskommunikation und Physikvermittlung.
-
-Wäre ein solches Vorhaben aus Ihrer Sicht grundsätzlich interessant und im Rahmen Ihres Fachbereichs umsetzbar? Die konkreten Themen und Konzepte könnten wir gemeinsam weiterentwickeln.
-
-Über eine kurze Rückmeldung würde ich mich sehr freuen.
-Mit freundlichen Grüßen,
-Ida Wöstheinrich
 
 

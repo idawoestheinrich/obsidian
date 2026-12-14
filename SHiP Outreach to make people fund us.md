@@ -10,9 +10,11 @@
 		- Heiko could be the first supervisor ? 
 		- Didaktik- fragen : ist das thema geeignet? 
 			- priemer@physik.hu-berlin.de, 
+			- [x] wrote to 
 		- [x] Ask Ulli about the minecraft project Idea they had
 	- A bit harder: Get someone from a different direction:
-	- 
+	- https://project-sci.com/#kontakt
+		- [x] wrote to 
 	- **Masterarbeiten für Wissenschaftsmanagment** an der TU: [https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/wissenschaftsmanagement-m-sc](https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/wissenschaftsmanagement-m-sc)
 	- II. Bekanntmachungen, Gemeinsame Kommissionen
 		Ständige Gemeinsame Kommission mit Entscheidungsbefugnis (GKmE) zur Einrichtung und Betreuung des Universitäts¸bergreifenden Masterstudiengangs Computational Neuroscience
@@ -21,10 +23,12 @@
 		Stellv. Vors.: Prof. Dr. Richard Kempter, HU Berlin
 	- annette.mayer@tu-berlin.de, hans-liudger.dienel@tu-berlin.de,
 		- weiterbildung@tub.co
+		- [x] wrote to 
 	- Der GD des Instituts für Medienwissenschaften ist auch Mitglied des IfP, Weil der mal physik studiert hat und gerade den Outreach macht für das CSMB - den um Unterstützung bitten? - ckassung@culture.hu-berlin.de
 					![[Pasted image 20261208134425.png]]	
 	Bei der UDK gibt es im Studiengang   „Gesellschafts- und Wirtschaftskommunikation“. das Modul **Kommunikationsprojekt**. 
 	Niklas.Schrape@HTW-Berlin.de
+	- [x] wrote to 
 	 - **Ihr Unternehmen möchte studentische Projekte unterstützen?**
 		Alles, was die Studierenden von Ihnen brauchen, ist ein knappes einseitiges Briefing mit einer möglichst klaren und ganz realen kommunikativen Problemstellung sowie einer Ansprechperson für Rückfragen. 
 		Wir stellen das Briefing in unsere Projektbörse und sobald sich ein Team dafür interessiert, wird es mit Ihnen in Kontakt treten. Das Team wird dann als Prüfungsleistung eine Lösung für das von Ihnen definierte Problem erarbeiten — von der Analyse über die Strategieentwicklung bis hin zur Konzeption ganz konkreter Maßnahmen.
