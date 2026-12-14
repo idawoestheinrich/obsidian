@@ -48,7 +48,7 @@ Ask about uncertainties, look at coordinates of the plots
 	- [x] T 328 - a5dfbfe8aeedbe8d8c63e66537a2bd7a
 	- [x] Reservieren
 	- [x] Heraus Stiftung 
-	- [ ] FAZIT-STIFTUNG - wirtschaftlich hilfsbedürftige Promovierende - https://www.fazit-stiftung.de/foerderungen/reisekostenzuschuss-promotion
+	- [ ] Mögliche weitere Förderung: FAZIT-STIFTUNG - wirtschaftlich hilfsbedürftige Promovierende - https://www.fazit-stiftung.de/foerderungen/reisekostenzuschuss-promotion
 	- [ ] Frauenförderung 
 	- [ ] HUG https://www.hug-berlin.de
 - [ ] Wir brauchen Social Media/Redit/
