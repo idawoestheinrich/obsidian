@@ -8,9 +8,11 @@
 - **Solution: get Master or Bachelor Students to work for us** 
 	- Easy if its students studying physics for teaching 
 		- Heiko could be the first supervisor ? 
-		- Didaktik- fragen : ist das thema geeignet? - B. Priemer
+		- Didaktik- fragen : ist das thema geeignet? 
+			- priemer@physik.hu-berlin.de, 
 		- [x] Ask Ulli about the minecraft project Idea they had
 	- A bit harder: Get someone from a different direction:
+	- 
 	- **Masterarbeiten für Wissenschaftsmanagment** an der TU: [https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/wissenschaftsmanagement-m-sc](https://www.tu.berlin/studieren/studienangebot/gesamtes-studienangebot/studiengang/wissenschaftsmanagement-m-sc)
 	- II. Bekanntmachungen, Gemeinsame Kommissionen
 		Ständige Gemeinsame Kommission mit Entscheidungsbefugnis (GKmE) zur Einrichtung und Betreuung des Universitäts¸bergreifenden Masterstudiengangs Computational Neuroscience
