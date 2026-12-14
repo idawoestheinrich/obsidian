@@ -34,17 +34,17 @@ Ask about uncertainties, look at coordinates of the plots
 - [x] Normalised measurements to the mean of the first row (not always)
 	- [x] Test for every measurement if it stays the same an what the difference is
 - [ ] SBT meeting 08.12.26: 
-	- [ ] Wie machen wir das mit der Bewegung von dem Container? Turm verwenden?  - wo ist die Laffete
+	- [x] Wie machen wir das mit der Bewegung von dem Container? Turm verwenden?  - wo ist die Laffete
 		- [ ] Measurements we want to take - Container - do we want to have Cell A
-	- [ ] Was soll ich bei der DPG erzählen - SBT overview talk - it gives an overview of the project - flexible 
-		- [ ] Teaser of everything - testbeam, fairship, 
-	- [ ] Tilman - would you be able to simulate what happens if our rotation is of axis? - DESY testbeam of center 
-		- [ ] Know the lightyield distribution of the 8 SiPMs is distributed 
+	- [x] Was soll ich bei der DPG erzählen - SBT overview talk - it gives an overview of the project - flexible 
+		- [x] Teaser of everything - testbeam, fairship, 
+	- [x] Tilman - would you be able to simulate what happens if our rotation is of axis? - DESY testbeam of center 
+		- [x] Know the lightyield distribution of the 8 SiPMs is distributed 
 			- For optimal optical coupling - Vector on the WOM 
 - [ ] DPG 2027
-	- [ ] Abstract  bis 15.Dezember  - verfassen und 
+	- [x] Abstract  bis 15.Dezember  - verfassen und 
 	- [x] mit Johel korrdinieren - SHiP sbt overview talk
-	- [ ] DPG Kostenbeantragen
+	- [x] DPG Kostenbeantragen
 	- [x] T 328 - a5dfbfe8aeedbe8d8c63e66537a2bd7a
 	- [x] Reservieren
 	- [x] Heraus Stiftung 
