@@ -1,2 +1,2 @@
 - [ ] obsidian pinnen
-- [ ] 
+- [ ] Gentner Programm 
