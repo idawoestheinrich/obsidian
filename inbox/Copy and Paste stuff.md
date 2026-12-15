@@ -1,19 +1,5 @@
-@property
-
-def filename(self):
-
-return self.datamanager.filename
-
-  
-
-@property
-
-def foldername(self):
-
-return self.datamanager.foldername
-
-  
-
+- Ist die Blende größer als D≈13,75mm, passt die komplette Beugungsinformation der Einzellinie durch die Blende. Auf dem Sensor entsteht ein scharfes Bild, und der Abstand zwischen den Linien ist problemlos auflösbar.
+- Wird die Blende **kleiner** als D≈13,75mm, schneidet die Blende das Beugungsbild der Einzellinie ab. Dadurch wird das Beugungsscheibchen der Blende auf dem Sensor größer als der Linienabstand und erst dann verschwimmen die Linien ineinander.
 # Hardware Delegation Wrappers
 
 def connect_hardware(self): return self.hardware.connect_hardware()
