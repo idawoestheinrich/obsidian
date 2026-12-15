@@ -51,7 +51,8 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] Mögliche weitere Förderung: FAZIT-STIFTUNG - wirtschaftlich hilfsbedürftige Promovierende - https://www.fazit-stiftung.de/foerderungen/reisekostenzuschuss-promotion
 	- [ ] Frauenförderung 
 	- [ ] HUG https://www.hug-berlin.de
-- [ ] Wir brauchen Social Media/Redit/
+		- [ ] Sollten wir uns gemeinsam bewerben oder einzeln
+- [x] Wir brauchen Social Media/Redit/
 	- [x] Email an CERN
 	- [x] Masterstudis?
 	- Die CERN-Kommunikationsabteilung dabei helfen, die physikalischen Hintergründe, die Entwicklungen, Meilensteine usw. Ihres Experiments zu vermitteln.
@@ -72,6 +73,7 @@ Ask about uncertainties, look at coordinates of the plots
 	- [x] Mark mal fragen was er braucht - files - Magnus Dominik einladen 
 - [x] Stundenabrechnung für die letzten zwei Monate machen
 - [x] How big is the fraction of secondary photons detected by the sipm 
+- [ ] SBT - would it be possible for us to take a summer student?
 - [ ] How does the theoretical tickness compare to the real one
 - [ ] Fit the drop with simulation
 - [x] Heiko nach Termin für die Besprechung des Zwischenstands fragen
@@ -104,10 +106,10 @@ Ask about uncertainties, look at coordinates of the plots
 - [x] Reisekostenabrechnung Kollaborationsmeeting
 - [ ] Welche pipette könnten wir verwenden?
 - [ ] Fluorescence der Farbe regelmäßig testen?
-
+- [ ] Liste mit Sachen die fehlen/Folie anbringen
+	- [ ] Perform measurements with Glycerol and without Glycerol
 - [x] Target links in den Abbildung 
 - [x] Messung mit der LED Intensität über die Amplitude der Photomultiplier
-- [ ] Liste mit Sachen die fehlen/Folie anbringen
 - [x] Ratio entfernen / wieder ersetzen - SiPMin_in vielleicht in Ref_in umbenennen und Trans_in
 - [x] Thickness of the dye on the y- axis - Heiko Schicken
 
@@ -123,7 +125,7 @@ Ask about uncertainties, look at coordinates of the plots
 		- [x] Quality Control
 		- [x] Outreach
 - [x] Redo the analysis of Julians measurements
-	- [ ] Perform measurements with Glycerol and without Glycerol
+
 
 - [x] CAD files für Dip Coating? 
 - [x] Masterclass Training schreiben Termine- 
@@ -161,9 +163,9 @@ Till end of October:
 	- [x] [[3. Übung Optik WS2026-27]]
 	- [x] 4. Übung
 	- [x] 5. Übung
-	- [ ] 6. Übung 
-	- [ ] 7. Übung
-	- [ ] 8. Übung
+	- [x] 6. Übung 
+	- [x] 7. Übung
+	- [x] 8. Übung
 	- [ ] 9. Übung
 	- [ ] 10. Übung
 	- [ ] 11. Übung
@@ -171,7 +173,7 @@ Till end of October:
 	- [ ] 13. Übung
 	- [ ] 14. Übung
 - [ ] Feedback on SHiP Website
-- [ ] Send Outreach Emails:
+- [x] Send Outreach Emails:
 	- [x] IPPOG
 	- [x] CERN website
 	- [x] article
