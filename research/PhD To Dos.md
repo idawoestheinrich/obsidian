@@ -35,6 +35,8 @@ Ask about uncertainties, look at coordinates of the plots
 	- [x] Test for every measurement if it stays the same an what the difference is
 - [ ] SBT meeting 15th december 2026
 	- [ ] Send gulielmo pictures
+	- [ ] HUG https://www.hug-berlin.de
+		- [ ] Sollten wir uns gemeinsam bewerben oder einzeln
 	- [ ] Should we take a CERN summer student
 - [x] SBT meeting 08.12.26: 
 	- [x] Wie machen wir das mit der Bewegung von dem Container? Turm verwenden?  - wo ist die Laffete
@@ -169,7 +171,7 @@ Till end of October:
 	- [x] 6. Übung 
 	- [x] 7. Übung
 	- [x] 8. Übung
-	- [ ] 9. Übung
+	- [x] 9. Übung
 	- [ ] 10. Übung
 	- [ ] 11. Übung
 	- [ ] 12. Übung
