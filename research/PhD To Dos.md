@@ -38,7 +38,7 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] HUG https://www.hug-berlin.de
 		- [ ] Sollten wir uns gemeinsam bewerben oder einzeln
 	- [x] Should we take a CERN summer student
-	- [ ] Welche WOMs sollen ins aging?
+	- [ ] Welche WOMs sollen ins Aging?
 - [x] SBT meeting 08.12.26: 
 	- [x] Wie machen wir das mit der Bewegung von dem Container? Turm verwenden?  - wo ist die Laffete
 		- [x] Measurements we want to take - Container - do we want to have Cell A
