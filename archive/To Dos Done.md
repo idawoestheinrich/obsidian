@@ -1,42 +1,63 @@
 
 
 ### Till December 2027
-
-- Bescheid sagen, dass man im Chemielabor arbeitet
 - [x] Git befülllen 
-- [ ] Git SBT plannen 
-- [ ] Do the tutorial on aegir  https://indico.cern.ch/event/1730912/sessions/687277/#20261021 
+- [x] Git SBT plannen 
+- [x] Normalised measurements to the mean of the first row (not always)
+	- [x] Test for every measurement if it stays the same an what the difference is
+- [x] SBT/HU meeting 15th december 2026
+	- [x] Send gulielmo pictures
+	- [x] Should we take a CERN summer student
+- [x] SBT meeting 08.12.26: 
+	- [x] Wie machen wir das mit der Bewegung von dem Container? Turm verwenden?  - wo ist die Laffete
+		- [x] Measurements we want to take - Container - do we want to have Cell A
+	- [x] Was soll ich bei der DPG erzählen - SBT overview talk - it gives an overview of the project - flexible 
+		- [x] Teaser of everything - testbeam, fairship, 
+	- [x] Tilman - would you be able to simulate what happens if our rotation is of axis? - DESY testbeam of center 
+		- [x] Know the lightyield distribution of the 8 SiPMs is distributed 
+			- For optimal optical coupling - Vector on the WOM 
+- [ ] DPG 2027
+	- [x] Abstract  bis 15.Dezember  - verfassen und 
+	- [x] mit Johel korrdinieren - SHiP sbt overview talk
+	- [x] DPG Kostenbeantragen
+	- [x] T 328 - a5dfbfe8aeedbe8d8c63e66537a2bd7a
+	- [x] Reservieren
+	- [x] Heraus Stiftung 
+- [x] Wir brauchen Social Media/Redit/
+	- [x] Email an CERN
+	- [x] Masterstudis?
+	- Die CERN-Kommunikationsabteilung dabei helfen, die physikalischen Hintergründe, die Entwicklungen, Meilensteine usw. Ihres Experiments zu vermitteln.
+	- Anfang 2027 ein Treffen mit unseren Kollegen aus dem Bereich Social Media und einigen Ihrer Kollegen organisieren. 
+		- Weitere Kollegen von SHiP einladen? (zum Beispiel den Spokes Person?)
+
+- [x] Spandan (Spondon) testbeam-analysis und 3 Datensätze schicken, Fairhurst thesis 
+- [x] Nichols email an Daniel Weiterleiten
+- [x] Zusätzliche kurzfristige Tätigkeit melden 2x
+	- [x] Ausfüllen
+	- [x] Abschicken
+- Aegir:
+	- [x] Schaffen wir es mit dem neuen Framework zu den TDRs so weit zu sein Fairship zu rekonstruieren - **Ja!**
+	- [x] Mark mal fragen was er braucht - files - Magnus Dominik einladen 
 - [x] Stundenabrechnung für die letzten zwei Monate machen
-- Fellow SHiP at CERN after phd? 
 - [x] How big is the fraction of secondary photons detected by the sipm 
-- [ ] How does the theoretical tickness compare to the real one
+- [x] SBT - would it be possible for us to take a summer student?
 - [x] Heiko nach Termin für die Besprechung des Zwischenstands fragen
-- [ ] Design a Quality Control for glued WOMs?
-- [ ] Notausschalter 
-	- [ ] Kameras
-- [ ] Webinterface
-- [ ] Digitalisierung in Aegir - https://indico.cern.ch/event/1754218/contributions/7381989/attachments/3387006/6084267/SHiPReco_CM_261123.pdf
-	- [ ] Vorläufige Dummy für die WOM Antwort - beide WOMs sehen genau das selber -
-	- [ ] Jeder WOM hat 8 Kanäle
-	- [ ] Mark mal fragen was er braucht - files - Magnus Dominik einladen 
+	- [[202612 - Phd Zwischenbilanz]]
+- [x] Video Skript 
+	- [x] Schreiben
+# August - October 2026
+		- [x] Maik schreiben
+	- [ ] Farbe neu mischen 
+		- [ ] - Im Januar 
+		- [x] Constantin fragen 
+		- lutz.pospisil@chemie.hu-berlin.de
 - [x] Maik nach der Aufbewahrungsplatte fragen
-- [ ] Git für SHiP outreach
-	- [ ] Readmes auf Gitlab Erklärungen zu den Bildern
 - [x] Reisekostenabrechnung Kollaborationsmeeting
-- [ ] Welche pipette könnten wir verwenden?
-- [ ] Fluorescence der Farbe regelmäßig testen?
-- [ ] Abstract DPG Tagung bis 15.Dezember 
 - [x] Target links in den Abbildung 
 - [x] Messung mit der LED Intensität über die Amplitude der Photomultiplier
-- [ ] Liste mit Sachen die fehlen/Folie anbringen
 - [x] Ratio entfernen / wieder ersetzen - SiPMin_in vielleicht in Ref_in umbenennen und Trans_in
 - [x] Thickness of the dye on the y- axis - Heiko Schicken
-- [ ] Video Skript Schreiben und wegschicken
-- [ ] CERN workshop material hochladen im wiki
-	- [ ] CERN Workshop 7.-9. Klasse Europaproject - Girls Day
-		- Fokus auf CERN als Europaproject 
-		- 90-120 min workshop / neue seite anlegen
-		- Dann Carmen Richter schreiben
+
 - [x] Upload Timons Rechnungen 
 - [x] Check if the transmission is saturated - Probably yes
 	- [x] Find a solution/Tape? Frischhalte folie 
@@ -49,13 +70,9 @@
 		- [x] Quality Control
 		- [x] Outreach
 - [x] Redo the analysis of Julians measurements
-	- [ ] Perform measurements with Glycerol and without Glycerol
-- [ ] Think of a better way to do documentation!
-	- [ ] Powerpoint presentations or PDFs!
-	- [ ] Set deadlines 
 - [x] CAD files für Dip Coating? 
 - [x] Masterclass Training schreiben Termine- 
-- [ ] Look for a better Chair for Home Office - Maybe a Camera
+- [x] Look for a better Chair for Home Office - Maybe a Camera
 - [x] Mit Hannes über die Edge Scans sprechen [link](https://docs.google.com/spreadsheets/d/14WBc94nIWAsXT4Mvu4Kdt2nMca36CPRMcNudUHGi6Gg/edit?pli=1&gid=1182448093#gid=1182448093) Zeile 183 ff
 - [x] Bestellung für den Temperatur stabilisierten PCB
  
@@ -64,60 +81,77 @@ Till end of October:
 	- LEPTO -DIS? Wirkungsquerschnitt steigt mit $1/q^2$ es sollten viel mehr scattering geben, der nicht tiefineleastisch ist. Resonate Production der Formfaktor bei $q^2 = 0$ ist 1- der integrierete wirkungsquerschnitt kann nicht divergieren 
 	- besorgt über den teil der nicht drin ist 
 	- Was macht das Hadronische System im Endzustand
-
-- [ ] Bring Code (and setup till end of October) to an end: 
 	- [x] Test different WOMs form Freiburg 
-		- [ ] and send it back
 	- [x] normalize Measurements to mean of the first row 
-	- [ ] try to reduce the noice in the PMT when having the new PCB installed
 	- [x] does the transmission fit simulation of the thickness of the dye?
-	- [ ] compare PMT response with simulation
-	- [ ] Monitor High Voltage on PMT
-		- [ ] Messungen mit verschiedenener HV PMT +- 10V 
 	- [ ] wom_quality_control repository füllen
 		- [x] WOMqc class aufteilen
-		- [ ] Doku
 		- [x] Heatup
 		- [x] Temperature Korrekturen implementieren
 			- [x] Check if this was done correctly
-		- [ ] Kalibrierung des PMTs und der SiPMs
-# August - October 2026
-- Maik ist auf unbestimmte Zeit nicht mehr da. 
-- [x] Checken, ob mit der DAAD alles klar geht.
-- [x] Plot in Git Hochladen
-- [x] Email SBT mit der neuen Directory
-- [ ] For the November Collaboration Meeting
-	- [x] Funding
-	- [x] Reisekostenantrag
-	- [ ] Booking 
-Till end of October: 
+
+14.09.2026 
+- [x] Correct 4-Cell Prototype Paper
+- [ ] Prepare Teaching Optic Tutorien
+	- [x] 1. Übung
+	- [x] [[2. Übung Optik WS2026-27]]
+	- [x] [[3. Übung Optik WS2026-27]]
+	- [x] 4. Übung
+	- [x] 5. Übung
+	- [x] 6. Übung 
+	- [x] 7. Übung
+	- [x] 8. Übung
+	- [x] 9. Übung
+- [x] Send Outreach Emails:
+	- [x] IPPOG
+	- [x] CERN website
+	- [x] article
+- Jakobs Arbeit mit PMMA slides sollte wiederholt werden - 
+	- [x] Von wem wurde das Spektrometer verwendet? - nicht in Jakobs Arbeit - PerkinElmer Lambda 950 spectrometer used in UV-Vis-NIR spectroscopy in the the SALSA Application lab at the HU which is supervised by Dr. Thomas Schmid
+	- [x] Haben wir noch unbeschichtete PMMA slides? 
+	- Ja haben wir - Maik hat welche und im Labor sind noch welche - sowohl casted als auch extruded
+	- [x] Maik fragen? 
+	- [x] Labor Nachschauen
+	- Plättchen nehmen, die casted sind und auch extruded 
+
+21.08.2026
+Concerning the puzzle that we see more LY with the uncoated WOM than w/o any WOM: The SiPMs in use (S14160) have a hole wire bonding (HWB), which means in the centre of the SiPM there is (small) dead area. The following questions might be relevant: 
+1. Compared to the size of the light spot, what is the fraction of light not detected because of the HWB blind spot? 
+2. What are the sizes of the light spots on the SiPMs in all the cases and Is the position of the light spot always within the full acceptance of the SiPM? 
+3. Is the position of the light spot on the SiPMs with and without the WOM tube
+04.08.2026
+
+- [x] Maik - dichte abdeckung für den PMT?
+- [x] Heiko über Matthias Erfahrung mit [[FPGA chips]] berichten
+
+
+
+ALPs
+- [x] Paper lesen von Matei 
+	- [ ] [Detector performance at SHiP for cascade-produced long-lived particles](https://arxiv.org/pdf/2606.07743)
+		- [x] 1 mal 
+
 - [x] Matei fragen ob wir ALP zerfälle im neuen Framework 
 	- LEPTO -DIS? Wirkungsquerschnitt steigt mit $1/q^2$ es sollten viel mehr scattering geben, der nicht tiefineleastisch ist. Resonate Production der Formfaktor bei $q^2 = 0$ ist 1- der integrierete wirkungsquerschnitt kann nicht divergieren 
 	- besorgt über den teil der nicht drin ist 
 	- Was macht das Hadronische System im Endzustand
 
-- [ ] Bring Code (and setup till end of October) to an end: 
 	- [x] Look at longterm Measurement with vs without WOM - 16.09.2026
 	- [x] at the measurements with covered reference - 16.09.2026
 	- [x] and without collimator
-	- [ ] Test different WOMs form Freiburg and send it back
 	- [x] Perform two longterm measurements with and without WOM
 		- [x] Without WOM
 		- [x] With WOM (Monday 31.08 - afternoon)
-	- [x] next step: - compute grouped_mean so that it can act on all the different qc.integrated data, etc. 
-	- [ ] Monitor High Voltage on PMT
-		- [ ] Messungen mit verschiedenener HV PMT +- 10V 
+	- [x] next step: - compute grouped_mean so that it can act on all the different qc.integrated data, etc.  
 	- [x] Infrared camera - next Year
 	- [x] Implement longer before measurement
 	- [x] Du könntest die Daten noch komprimieren, was bis zu 50% spart und nicht wirklich länger dauert: [https://numpy.org/devdocs/reference/generated/numpy.savez_compressed.html](https://numpy.org/devdocs/reference/generated/numpy.savez_compressed.html)
 	- [x] Und die ADC-Daten als short abspeichern (2 statt 4 bytes), das wären noch einmal 50% weniger
-	- [ ] wom_quality_control repository füllen
+	- [x] wom_quality_control repository füllen
 		- [x] WOMqc class aufteilen
-		- [ ] Doku
 		- [x] Heatup
 		- [x] Temperature Korrekturen implementieren
 			- [x] Check if this was done correctly
-		- [ ] Kalibrierung des PMTs und der SiPMs
 	
 14.09.2026 
 - [x] Coat WOM Tube - Fast and slower 
@@ -128,9 +162,9 @@ Till end of October:
 - [x] Löschen des Alten Ordners im SBT meeting besprechen
 - [x] Copy Simulation data 
 - [x] CheapCal Paper - Oslo University - *Tunable Light Scattering in Cast Organic Scintillators via BaSO44​ Nanoparticle Doping: A Short Summary*
-- [ ] Send Outreach Emails:
+- [x] Send Outreach Emails:
 	- [x] IPPOG
-	- [ ] CERN website
+	- [x] CERN website
 	- [x] article
 - [x] Create Slides for the Workshop on Tuesday 
 - [x] Reisekostenabrechnung Kaiserslautern 
@@ -162,7 +196,6 @@ Till end of October:
 - [x] First release of sea cucumber? The cool stuff that Alice does
 04.08.2026
 Quality Control and WOMs:
-- [ ] Sicherung für den PMT, Abdeckung - Dicht - 3D gedruckt
 	- [x] Maik fragen
 - [x] Temperatur des Motors
 	- [x] Maik fragen

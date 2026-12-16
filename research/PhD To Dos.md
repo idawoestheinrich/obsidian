@@ -26,62 +26,32 @@ Ask about uncertainties, look at coordinates of the plots
 - Maik ist auf unbestimmte Zeit nicht mehr da. 
 - Bescheid sagen, dass man im Chemielabor arbeitet
 - Fellow SHiP at CERN after phd? 
-- [x] Git befülllen 
 - [x] Git SBT plannen 
 	- [ ] Git SBT wiki und readmes
 - [ ] Git für SHiP outreach
 	- [ ] Readmes auf Gitlab Erklärungen zu den Bildern
-- [x] Normalised measurements to the mean of the first row (not always)
-	- [x] Test for every measurement if it stays the same an what the difference is
 - [ ] SBT/HU meeting 15th december 2026
 	- [x] Send gulielmo pictures
 	- [ ] HUG https://www.hug-berlin.de
 		- [ ] Sollten wir uns gemeinsam bewerben oder einzeln
 	- [x] Should we take a CERN summer student
 	- [ ] Welche WOMs sollen ins Aging?
-- [x] SBT meeting 08.12.26: 
-	- [x] Wie machen wir das mit der Bewegung von dem Container? Turm verwenden?  - wo ist die Laffete
-		- [x] Measurements we want to take - Container - do we want to have Cell A
-	- [x] Was soll ich bei der DPG erzählen - SBT overview talk - it gives an overview of the project - flexible 
-		- [x] Teaser of everything - testbeam, fairship, 
-	- [x] Tilman - would you be able to simulate what happens if our rotation is of axis? - DESY testbeam of center 
-		- [x] Know the lightyield distribution of the 8 SiPMs is distributed 
-			- For optimal optical coupling - Vector on the WOM 
 - [ ] DPG 2027
-	- [x] Abstract  bis 15.Dezember  - verfassen und 
-	- [x] mit Johel korrdinieren - SHiP sbt overview talk
-	- [x] DPG Kostenbeantragen
-	- [x] T 328 - a5dfbfe8aeedbe8d8c63e66537a2bd7a
-	- [x] Reservieren
-	- [x] Heraus Stiftung 
 	- [ ] Mögliche weitere Förderung: FAZIT-STIFTUNG - wirtschaftlich hilfsbedürftige Promovierende - https://www.fazit-stiftung.de/foerderungen/reisekostenzuschuss-promotion
 	- [ ] Frauenförderung 
 	- [ ] HUG https://www.hug-berlin.de
 		- [ ] Sollten wir uns gemeinsam bewerben oder einzeln
-- [x] Wir brauchen Social Media/Redit/
-	- [x] Email an CERN
-	- [x] Masterstudis?
+-  Wir brauchen Social Media/Redit/
 	- Die CERN-Kommunikationsabteilung dabei helfen, die physikalischen Hintergründe, die Entwicklungen, Meilensteine usw. Ihres Experiments zu vermitteln.
 	- Anfang 2027 ein Treffen mit unseren Kollegen aus dem Bereich Social Media und einigen Ihrer Kollegen organisieren. 
 		- Weitere Kollegen von SHiP einladen? (zum Beispiel den Spokes Person?)
-
-- [x] Spandan (Spondon) testbeam-analysis und 3 Datensätze schicken, Fairhurst thesis 
-- [x] Nichols email an Daniel Weiterleiten
-- [x] Zusätzliche kurzfristige Tätigkeit melden 2x
-	- [x] Ausfüllen
-	- [x] Abschicken
 - [ ] Do the tutorial on aegir  https://indico.cern.ch/event/1730912/sessions/687277/#20261021 
 - [ ] Digitalisierung in Aegir - https://indico.cern.ch/event/1754218/contributions/7381989/attachments/3387006/6084267/SHiPReco_CM_261123.pdf
-	- [ ] Schaffen wir es mit dem neuen Framework zu den TDRs so weit zu sein Fairship zu rekonstruieren - **Ja!**
 	- [ ] Vorläufige Dummy Digitalisierung für die WOM Antwort - beide WOMs sehen genau das selbe -
 	- [ ] Jeder WOM hat 8 Kanäle
-	- [x] Mark mal fragen was er braucht - files - Magnus Dominik einladen 
-- [x] Stundenabrechnung für die letzten zwei Monate machen
-- [x] How big is the fraction of secondary photons detected by the sipm 
-- [x] SBT - would it be possible for us to take a summer student?
+
 - [ ] How does the theoretical tickness compare to the real one
 - [ ] Fit the drop with simulation
-- [x] Heiko nach Termin für die Besprechung des Zwischenstands fragen
 - [ ] Design a Quality Control for glued WOMs?
 - [ ] Webinterface
 - [x] Video Skript 
@@ -101,7 +71,6 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] 3mm WOM zweimal mit 150mm/min 
 	- [ ] 2mm WOMs coaten
 	- [ ] Einlage in die Klimakammer konzepieren - 
-		- [x] Maik schreiben
 	- [ ] Farbe neu mischen 
 		- [ ] - Im Januar 
 		- [x] Constantin fragen 
@@ -109,38 +78,10 @@ Ask about uncertainties, look at coordinates of the plots
 - [ ] Repeat the Measurements with different holding rings
 - [ ] Notausschalter 
 	- [ ] Kameras
-
-- [x] Maik nach der Aufbewahrungsplatte fragen
-- [x] Reisekostenabrechnung Kollaborationsmeeting
 - [ ] Welche pipette könnten wir verwenden?
 - [ ] Fluorescence der Farbe regelmäßig testen?
 - [ ] Liste mit Sachen die fehlen/Folie anbringen	
 - [ ] Perform measurements with Glycerol and without Glycerol
-- [x] Target links in den Abbildung 
-- [x] Messung mit der LED Intensität über die Amplitude der Photomultiplier
-- [x] Ratio entfernen / wieder ersetzen - SiPMin_in vielleicht in Ref_in umbenennen und Trans_in
-- [x] Thickness of the dye on the y- axis - Heiko Schicken
-
-- [x] Upload Timons Rechnungen 
-- [x] Check if the transmission is saturated - Probably yes
-	- [x] Find a solution/Tape? Frischhalte folie 
-	- [x] A bit of optical paper towel
-- [x] For the November Collaboration Meeting
-	- [x] Funding
-	- [x] Reisekostenantrag
-	- [x] Booking 
-	- [x] Prepare Talks
-		- [x] Quality Control
-		- [x] Outreach
-- [x] Redo the analysis of Julians measurements
-
-
-- [x] CAD files für Dip Coating? 
-- [x] Masterclass Training schreiben Termine- 
-- [x] Look for a better Chair for Home Office - Maybe a Camera
-- [x] Mit Hannes über die Edge Scans sprechen [link](https://docs.google.com/spreadsheets/d/14WBc94nIWAsXT4Mvu4Kdt2nMca36CPRMcNudUHGi6Gg/edit?pli=1&gid=1182448093#gid=1182448093) Zeile 183 ff
-- [x] Bestellung für den Temperatur stabilisierten PCB
- 
 Till end of October: 
 - [ ] Matei fragen ob wir ALP zerfälle im neuen Framework 
 	- LEPTO -DIS? Wirkungsquerschnitt steigt mit $1/q^2$ es sollten viel mehr scattering geben, der nicht tiefineleastisch ist. Resonate Production der Formfaktor bei $q^2 = 0$ ist 1- der integrierete wirkungsquerschnitt kann nicht divergieren 
@@ -164,33 +105,15 @@ Till end of October:
 			- [x] Check if this was done correctly
 		- [ ] Kalibrierung des PMTs und der SiPMs
 14.09.2026 
-- [x] Correct 4-Cell Prototype Paper
 - [ ] Prepare Teaching Optic Tutorien
-	- [x] 1. Übung
-	- [x] [[2. Übung Optik WS2026-27]]
-	- [x] [[3. Übung Optik WS2026-27]]
-	- [x] 4. Übung
-	- [x] 5. Übung
-	- [x] 6. Übung 
-	- [x] 7. Übung
-	- [x] 8. Übung
-	- [x] 9. Übung
 	- [ ] 10. Übung
 	- [ ] 11. Übung
 	- [ ] 12. Übung
 	- [ ] 13. Übung
 	- [ ] 14. Übung
 - [ ] Feedback on SHiP Website
-- [x] Send Outreach Emails:
-	- [x] IPPOG
-	- [x] CERN website
-	- [x] article
 - Jakobs Arbeit mit PMMA slides sollte wiederholt werden - 
-	- [x] Von wem wurde das Spektrometer verwendet? - nicht in Jakobs Arbeit - PerkinElmer Lambda 950 spectrometer used in UV-Vis-NIR spectroscopy in the the SALSA Application lab at the HU which is supervised by Dr. Thomas Schmid
-	- [x] Haben wir noch unbeschichtete PMMA slides? 
 	- Ja haben wir - Maik hat welche und im Labor sind noch welche - sowohl casted als auch extruded
-	- [x] Maik fragen? 
-	- [x] Labor Nachschauen
 	- [ ] Freiburg fragen? 
 	- Plättchen nehmen, die casted sind und auch extruded 
 
@@ -211,12 +134,6 @@ Quality Control and WOMs:
 	- [ ] Untere Farbe entfernen - automatisiert - auch mit dem Dip coater?
 		- [ ] Deckel mit eingebauter schale - die ebenfalls einen Deckel hat
 	- [ ] Dipcoating platte designen
-
-
-- [x] Maik - dichte abdeckung für den PMT?
-- [x] Heiko über Matthias Erfahrung mit [[FPGA chips]] berichten
-
-
 
 ALPs
 - [ ] Paper lesen von Matei 
@@ -243,9 +160,7 @@ Orga:
 
 
 - [ ] Neuen Computer einrichten
-	- [x] Neuer Computer Zotero Integration, Milena, Jule Tips
 - [ ] Start to have a longterm time plan 
-- [x] Safe stuff from notability and delete it - cancel the abbo
 - [ ] Work into Claude [[Tips for agentic coding 2026]] - get paid version?
 
 Other stuff:
@@ -285,9 +200,6 @@ Other stuff:
 			- Hannes vielleicht? 
 			- Nicht attraktiv - eigentlich ein Schlag ins Gesicht 50% und man muss sich noch selbst versichern 
 		- Förderung in der nächsten Periode
-
-
-- [x] Do [git lab tutorial](https://docs.gitlab.com/tutorials/)
 - [ ] Copy data to new directory 
 	- [ ] Simulation data
 
