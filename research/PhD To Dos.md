@@ -33,11 +33,12 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] Readmes auf Gitlab Erklärungen zu den Bildern
 - [x] Normalised measurements to the mean of the first row (not always)
 	- [x] Test for every measurement if it stays the same an what the difference is
-- [ ] SBT meeting 15th december 2026
-	- [ ] Send gulielmo pictures
+- [ ] SBT/HU meeting 15th december 2026
+	- [x] Send gulielmo pictures
 	- [ ] HUG https://www.hug-berlin.de
 		- [ ] Sollten wir uns gemeinsam bewerben oder einzeln
 	- [ ] Should we take a CERN summer student
+	- [ ] Welche WOMs sollen ins aging?
 - [x] SBT meeting 08.12.26: 
 	- [x] Wie machen wir das mit der Bewegung von dem Container? Turm verwenden?  - wo ist die Laffete
 		- [x] Measurements we want to take - Container - do we want to have Cell A
