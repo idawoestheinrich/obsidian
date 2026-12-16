@@ -36,6 +36,7 @@ Ask about uncertainties, look at coordinates of the plots
 		- [ ] Sollten wir uns gemeinsam bewerben oder einzeln
 	- [x] Should we take a CERN summer student
 	- [ ] Welche WOMs sollen ins Aging?
+	- [ ] Messung mit noch gerningerer Intensität
 - [ ] DPG 2027
 	- [ ] Mögliche weitere Förderung: FAZIT-STIFTUNG - wirtschaftlich hilfsbedürftige Promovierende - https://www.fazit-stiftung.de/foerderungen/reisekostenzuschuss-promotion
 	- [ ] Frauenförderung 
