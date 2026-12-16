@@ -37,7 +37,7 @@ Ask about uncertainties, look at coordinates of the plots
 	- [x] Send gulielmo pictures
 	- [ ] HUG https://www.hug-berlin.de
 		- [ ] Sollten wir uns gemeinsam bewerben oder einzeln
-	- [ ] Should we take a CERN summer student
+	- [x] Should we take a CERN summer student
 	- [ ] Welche WOMs sollen ins aging?
 - [x] SBT meeting 08.12.26: 
 	- [x] Wie machen wir das mit der Bewegung von dem Container? Turm verwenden?  - wo ist die Laffete
@@ -65,7 +65,6 @@ Ask about uncertainties, look at coordinates of the plots
 	- Anfang 2027 ein Treffen mit unseren Kollegen aus dem Bereich Social Media und einigen Ihrer Kollegen organisieren. 
 		- Weitere Kollegen von SHiP einladen? (zum Beispiel den Spokes Person?)
 
-Übersetzt mit DeepL.com (kostenlose Version)
 - [x] Spandan (Spondon) testbeam-analysis und 3 Datensätze schicken, Fairhurst thesis 
 - [x] Nichols email an Daniel Weiterleiten
 - [x] Zusätzliche kurzfristige Tätigkeit melden 2x
@@ -79,7 +78,7 @@ Ask about uncertainties, look at coordinates of the plots
 	- [x] Mark mal fragen was er braucht - files - Magnus Dominik einladen 
 - [x] Stundenabrechnung für die letzten zwei Monate machen
 - [x] How big is the fraction of secondary photons detected by the sipm 
-- [ ] SBT - would it be possible for us to take a summer student?
+- [x] SBT - would it be possible for us to take a summer student?
 - [ ] How does the theoretical tickness compare to the real one
 - [ ] Fit the drop with simulation
 - [x] Heiko nach Termin für die Besprechung des Zwischenstands fragen
@@ -103,7 +102,10 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] 2mm WOMs coaten
 	- [ ] Einlage in die Klimakammer konzepieren - 
 		- [x] Maik schreiben
-	- [ ] Farbe neu mischen - Constantin fragen  - lutz.pospisil@chemie.hu-berlin.de
+	- [ ] Farbe neu mischen 
+		- [ ] - Im Januar 
+		- [x] Constantin fragen 
+		- lutz.pospisil@chemie.hu-berlin.de
 - [ ] Repeat the Measurements with different holding rings
 - [ ] Notausschalter 
 	- [ ] Kameras
@@ -112,8 +114,8 @@ Ask about uncertainties, look at coordinates of the plots
 - [x] Reisekostenabrechnung Kollaborationsmeeting
 - [ ] Welche pipette könnten wir verwenden?
 - [ ] Fluorescence der Farbe regelmäßig testen?
-- [ ] Liste mit Sachen die fehlen/Folie anbringen
-	- [ ] Perform measurements with Glycerol and without Glycerol
+- [ ] Liste mit Sachen die fehlen/Folie anbringen	
+- [ ] Perform measurements with Glycerol and without Glycerol
 - [x] Target links in den Abbildung 
 - [x] Messung mit der LED Intensität über die Amplitude der Photomultiplier
 - [x] Ratio entfernen / wieder ersetzen - SiPMin_in vielleicht in Ref_in umbenennen und Trans_in
