@@ -5,10 +5,10 @@
 Warum existieren wir und woraus besteht die Dunkle Materie? 
 Was, wenn die Teilchen, die das Rätsel lösen, überall um uns herum sind – sie aber so selten mit ihrer Umgebung interagieren, dass wir ihre Spuren bisher verpasst haben?
 
-Das geplante Teilchenphysikexperiment **SHiP** (_Search for Hidden Particles_) am CERN sucht nach bislang unentdeckten Teilchen, die nur äußerst schwach mit der uns bekannten Materie wechselwirken, um einige der größten Rätsel der modernen Physik zu lösen.
+Am CERN wird gerade von einem internationalen Team ein Teilchenphysikexperiment  vorbereitet, das nach bislang unentdeckten Teilchen, die nur äußerst schwach mit der uns bekannten Materie wechselwirken, um einige der größten Rätsel der modernen Physik zu lösen:
+		**SHiP** (_Search for Hidden Particles_) 
 
-Aber wie überzeugt man Menschen, eine Suche zu unterstützen, wenn niemand eine Entdeckung versprechen kann? 
-Wir wollen SHiP eine wiedererkennbare Identität geben, die Menschen interessiert halten, während das Experiment Gestalt annimmt, und der Öffentlichkeit, politischen Entscheidungsträgern und potenziellen Partnern verständlich machen, warum Grundlagenforschung eine Investition wert ist.
+Während das Experiment immer mehr Gestalt annimmt, wollen wir die Faszination solcher Grundlagenforschung für eine breite Öffentlichkeit erlebbar machen und vermittelt, warum es sich für unsere Gesellschaft lohnt, in die Erforschung der fundamentalen Fragen des Universums zu investieren.
 
 Dafür suchen wir engagierte Studierende mit Faszination für die großen Fragen des Universums, die Lust haben, ein strategisches Kommunikationskonzept für SHiP zu entwickeln und daraus eine kreative, umsetzbare Social-Media-Kampagne abzuleiten. Vorkenntnisse in Physik sind nicht nötig – nur Neugier und Kreativität.
 
@@ -20,8 +20,8 @@ Dafür suchen wir engagierte Studierende mit Faszination für die großen Frage
 - **Nachhaltig umsetzen:** Eine realistische Kommunikationsstrategie entwickeln, die mit begrenzten Ressourcen funktioniert und eigenständig weitergeführt werden kann.
 
 Falls das dein Interesse weckt, melde dich gerne bei ship.outreach@cern.ch
-Wir freuen uns auf neue Perspektiven und Ideen!
-Wir wollen eure Perspektive: Was könnten Wissenschaftler:innen besser kommunizieren, und wie würdet ihr es tun?
+Wir freuen uns auf eure Perspektiven und Ideen!
+
 
 
 
