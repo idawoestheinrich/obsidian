@@ -30,6 +30,9 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] Git SBT wiki und readmes
 - [ ] Git für SHiP outreach
 	- [ ] Readmes auf Gitlab Erklärungen zu den Bildern
+- [ ] Check if baseline Correction works 
+- [ ] Write test functions for all signal processing functions
+- [ ] Elektronik - verstehen, was auf meinen PCBs passoert
 - [ ] SBT/HU meeting 15th december 2026
 	- [x] Send gulielmo pictures
 	- [ ] HUG https://www.hug-berlin.de
