@@ -37,6 +37,9 @@ Ask about uncertainties, look at coordinates of the plots
 	- [x] Send gulielmo pictures
 	- [ ] HUG https://www.hug-berlin.de
 		- [ ] Sollten wir uns gemeinsam bewerben oder einzeln
+		- [ ] Mainz - mit Johannes Studien am LAB vornehmen - 
+			- Notwendig für die Zusammenarbeit
+			- Mainz System 
 	- [x] Should we take a CERN summer student
 	- [ ] Welche WOMs sollen ins Aging?
 	- [ ] Messung mit noch Gerningerer Intensität - Langzeit 
