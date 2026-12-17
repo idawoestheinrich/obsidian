@@ -4,21 +4,30 @@
 
 Warum existieren wir und woraus besteht die Dunkle Materie? 
 Was, wenn die Teilchen, die das Rätsel lösen, überall um uns herum sind – sie aber so selten mit ihrer Umgebung interagieren, dass wir ihre Spuren bisher verpasst haben?
-Das geplante Teilchenphysikexperiment **SHiP** (_Search for Hidden Particles_) am CERN sucht nach bislang unentdeckten Teilchen und neuer Physik jenseits des Standardmodells. 
 
-Wir suchen stu
+Das geplante Teilchenphysikexperiment **SHiP** (_Search for Hidden Particles_) am CERN sucht nach bislang unentdeckten Teilchen, die nur äußerst schwach mit der uns bekannten Materie wechselwirken, um einige der größten Rätsel der modernen Physik zu lösen.
 
-**Eure Aufgabe:** Entwickelt eine durchdachte **Gesamtstrategie** sowie eine kreative, umsetzbare **Social-Media-Kampagne** für das SHiP-Experiment und setzt diese gemeinsam mit uns in die Tat um.
+Aber wie überzeugt man Menschen, eine Suche zu unterstützen, wenn niemand eine Entdeckung versprechen kann? 
+Wir wollen SHiP eine wiedererkennbare Identität geben, die Menschen interessiert halten, während das Experiment Gestalt annimmt, und der Öffentlichkeit, politischen Entscheidungsträgern und potenziellen Partnern verständlich machen, warum Grundlagenforschung eine Investition wert ist.
 
-**Das Ziel:**
-- **Faszination wecken:** Komplexe Grundlagenforschung nahbar und verständlich aufbereiten („Was ist SHiP und warum ist es cool?“).
-    
-- **Relevanz & Legitimität stärken:** Die wissenschaftliche, technologische und gesellschaftliche Bedeutung von Forschungsinvestitionen gegenüber Öffentlichkeit und Politik sichtbar machen.
-    
-- **Realistisch planen:** Entwicklung einer nachhaltigen Strategie, die auch mit begrenzten Ressourcen eigenständig weitergeführt werden kann.
-    
+Dafür suchen wir engagierte Studierende mit Faszination für die großen Fragen des Universums, die Lust haben, ein strategisches Kommunikationskonzept für SHiP zu entwickeln und daraus eine kreative, umsetzbare Social-Media-Kampagne abzuleiten. Vorkenntnisse in Physik sind nicht nötig – nur Neugier und Kreativität.
 
-**Wen wir suchen:** Ein engagierte Studierende mit Faszination für die großen Fragen des Universums, die Lust hat mit uns auf Wissenschaftskommunikation und dem Blick für eine clevere, ressourcenschonende Kampagnenplanung. Vorkenntnisse in Physik sind nicht nötig – nur Neugier und Kreativität.
+**Die Ziele:**
+- **Faszination wecken:** Die großen Fragen der Physik – von Materie und Antimaterie über Dunkle Materie bis zur Entstehung des Universums – spannend und verständlich erzählen: Was ist SHiP und warum ist es so faszinierend?
+- **Relevanz und Legitimität stärken:** Die wissenschaftliche, technologische und gesellschaftliche Bedeutung von SHiP und Grundlagenforschung vermitteln und die Legitimität von Forschungsinvestitionen gegenüber Öffentlichkeit und Politik stärken.
+- **Sichtbarkeit schaffen:** Eine kreative Social-Media-Strategie mit wiedererkennbaren Formaten entwickeln, die auch die Menschen hinter SHiP, ihre Motivation und ihre Forschung sichtbar macht.
+- **Reichweite aufbauen:** Potenziale für Kooperationen, Multiplikator:innen und neue Kommunikationskanäle erschließen.
+- **Nachhaltig umsetzen:** Eine realistische Kommunikationsstrategie entwickeln, die mit begrenzten Ressourcen funktioniert und eigenständig weitergeführt werden kann.
+
+Falls das dein Interesse weckt, melde dich gerne bei ship.outreach@cern.ch
+Wir freuen uns auf neue Perspektiven und Ideen!
+Wir wollen eure Perspektive: Was könnten Wissenschaftler:innen besser kommunizieren, und wie würdet ihr es tun?
+
+
+
+
+
+
 
 [SHiP](https://ship.cern/) (Search for Hidden Particles) ist ein geplantes Teilchenphysikexperiment am CERN, das nach bislang unentdeckten Teilchen und Hinweisen auf neue Physik jenseits des Standardmodells suchen soll.
 
