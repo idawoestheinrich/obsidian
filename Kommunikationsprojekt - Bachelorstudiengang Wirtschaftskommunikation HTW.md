@@ -3,12 +3,12 @@
 **Auf den Spuren des Unsichtbaren: Kommunikationsstrategie & Social-Media-Kampagne für das SHiP-Experiment am CERN**
 
 Warum existieren wir und woraus besteht die Dunkle Materie? 
-Was, wenn die Teilchen, die das Rätsel lösen, überall um uns herum sind – sie aber so selten mit ihrer Umgebung interagieren, dass wir ihre Spuren bisher verpasst haben?
+Was, wenn die Lösung dieser Rätsel die ganze Zeit vor uns lag – verborgen in Teilchen, die so selten wechselwirken, dass wir sie bislang nicht bemerkt haben?
 
-Am CERN wird gerade von einem internationalen Team ein Teilchenphysikexperiment  vorbereitet, das nach bislang unentdeckten Teilchen, die nur äußerst schwach mit der uns bekannten Materie wechselwirken, um einige der größten Rätsel der modernen Physik zu lösen:
-		**SHiP** (_Search for Hidden Particles_) 
+Am CERN wird gerade von einem internationalen Team ein Teilchenphysikexperiment  vorbereitet, das nach bislang unentdeckten Teilchen sucht, die nur äußerst schwach mit der uns bekannten Materie wechselwirken, um einige der größten Rätsel der modernen Physik zu lösen:
+		[**SHiP** (_Search for Hidden Particles_) ](https://ship.cern)
 
-Während das Experiment immer mehr Gestalt annimmt, wollen wir die Faszination solcher Grundlagenforschung für eine breite Öffentlichkeit erlebbar machen und vermittelt, warum es sich für unsere Gesellschaft lohnt, in die Erforschung der fundamentalen Fragen des Universums zu investieren.
+Während das Experiment immer mehr Gestalt annimmt, wollen wir die Faszination solcher Grundlagenforschung für eine breite Öffentlichkeit erlebbar machen und vermitteln, warum es sich für unsere Gesellschaft lohnt, in die Erforschung der fundamentalen Fragen des Universums zu investieren.
 
 Dafür suchen wir engagierte Studierende mit Faszination für die großen Fragen des Universums, die Lust haben, ein strategisches Kommunikationskonzept für SHiP zu entwickeln und daraus eine kreative, umsetzbare Social-Media-Kampagne abzuleiten. Vorkenntnisse in Physik sind nicht nötig – nur Neugier und Kreativität.
 
