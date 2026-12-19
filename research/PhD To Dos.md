@@ -32,17 +32,25 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] Readmes auf Gitlab Erklärungen zu den Bildern
 - [ ] Check if baseline Correction works 
 - [ ] Write test functions for all signal processing functions
-- [ ] Elektronik - verstehen, was auf meinen PCBs passoert
+- [ ] Email an Corine
+- [ ] Email an Film Forest
+- [ ] Email an project sci.com
+- [ ] Email an Lehre - 
+- [x] Email an Kommunikationsprojekt HTW
+	- [[Kommunikationsprojekt - Bachelorstudiengang Wirtschaftskommunikation HTW]]
+- [ ] Elektronik - verstehen, was auf meinen PCBs passiert
 - [ ] SBT/HU meeting 15th december 2026
 	- [x] Send gulielmo pictures
-	- [ ] HUG https://www.hug-berlin.de
-		- [ ] Sollten wir uns gemeinsam bewerben oder einzeln
-		- [ ] Mainz - mit Johannes Studien am LAB vornehmen - 
-			- Notwendig für die Zusammenarbeit
-			- Mainz System 
-	- [x] Should we take a CERN summer student
-	- [ ] Welche WOMs sollen ins Aging?
-	- [ ] Messung mit noch Gerningerer Intensität - Langzeit 
+	- [x] HUG https://www.hug-berlin.de
+		- [x] Sollten wir uns gemeinsam bewerben oder einzeln
+- [ ] Gemeinsame HUG bewerbung mit Mainz 
+	- mit Johannes Studien am LAB vornehmen - 
+	- Notwendig für die Zusammenarbeit
+	- Mainz System 
+- [x] Should we take a CERN summer student
+- [x] Welche WOMs sollen ins Aging?
+- [ ] Aging tests an WOM 16 Starten - Freitag 18.12 17:30 Uhr
+- [x] Messung mit noch Gerningerer Intensität - Langzeit 
 - [ ] DPG 2027
 	- [ ] Mögliche weitere Förderung: FAZIT-STIFTUNG - wirtschaftlich hilfsbedürftige Promovierende - https://www.fazit-stiftung.de/foerderungen/reisekostenzuschuss-promotion
 	- [ ] Frauenförderung 
@@ -82,7 +90,8 @@ Ask about uncertainties, look at coordinates of the plots
 		- [ ] - Im Januar 
 		- [x] Constantin fragen 
 		- lutz.pospisil@chemie.hu-berlin.de
-- [ ] Repeat the Measurements with different holding rings
+- [x] Repeat the Measurements with different holding rings
+	- [ ] Analysis of the different measurements
 - [ ] Notausschalter 
 	- [ ] Kameras
 - [ ] Welche pipette könnten wir verwenden?
