@@ -1,3 +1,71 @@
+### Outline
+We start with the sky and the stars with a town below, then remove stars and town, end scene on black screen.
+Introduce concept of particles, world is made of particles, but matter has a twin called antimatter -> show matter and antimatter (mirror image) -> annihilation, zoom out -> show annihilation and showcase matter excess, zoom out end on the earth/person. Then we have particles going through the person and never interacting, <those particles "lives" in a hidden world and the hidden world explains why there is more matter than antimatter>. SHiP is being built at CERN to uncover the Hidden World (Ocean). It works by striking a target at high intensity with a beam of accelerated particles. The remnants of the collision are filtered. Only hidden particles make it survive the filtering. They are incredibly rare, but thanks to  SHiP’s detectors, they can be observed. The high intensity will allow to study particles that we already met, that  interact rarely, but also allow new particles from the hidden world to be observed.
+In addition to explaining the excess of matter in the universe, SHiP will solve many other mysteries of the universe, such as the nature of Dark Matter or the origin of the Universe. (Anti-Tau -SHiP will complete the standard model?). Close with the sky, the town. Corporate epic end
+SHiP. Opening a new window into the universe.
+
+#### To be clarified
+Corporate epic end (feeling)
+Hidden World/Ocean concept
+tau/antitau treatement
+What makes SHiP special (intensity, long decay volume...)
+
+### Skript 
+Everything around us is made of matter particles, people, trees, this town and also all the stars you see if you look up in the sky.
+Yet, if our understanding of fundamental physics were correct, there would not be a single star and 
+
+
+Something is missing from our understanding of physics, something incredibly important but also incredibly faint. It is in fact so rare that it would be like looking at every grain of sand in the world, on every single beach or in every desert or elsewhere, trying to find the single, special grain of sand, the grain which explains why there is something and not nothing.
+
+**
+
+
+
+
+If you look up at the sky on a clear night, you would see up to 100 billion stars of all sizes.
+## Bullet Points
+-  Physics case
+   - physics questions/problem (very faint things were not looked at very much in the past)
+        - anti-matter/matter asymmetrie (in more detail)
+            - Why is there something instead of nothing?
+            - Remove stars and town
+            - Anti-Matter anhilation 
+            - zoom out Person 
+        - inflation - afterwards the universe starts expanding much faster 
+        - dark matter - only if we introduce SND
+    - Introduce the concept of particles - and thats where the solution could be (1 or 2 sentces)
+    - (Parameter space)
+- Where could the missing physics be?
+     - We know, that There are particles that fly through us and only interact with us once in a lifetime 
+    - There might be particles that never interact with us
+    - they are basically hidden
+    - "They would barely interact with anything, part of a hidden world that has slipped past every experiment so far."
+    - Particles going through the world without interacting 
+    - SHiP would investigate those rarely interacting particles, observing them, some for the first time and push deeper to uncover the Hidden World
+    - visual: white neutrino sometimes interacts, purple never does (only later in SHiP)
+- What is SHiP - search for hidden particleks
+    - Stay light on details
+    - Proton on target " producting lots of stuff", add myon shield, empty decay volume
+    - SHiP can essentially do **two** things 
+        - tau neutrinos/ anti-tau-neutrinos - looking at the least particles
+        - adress all of the above problems
+        - suddently hidden particle appears (purple)
+    - Should we also mention SND? 
+
+- What makes SHiP special 
+    - SHiP will observe the least observed particle (nu_tau) 26 vs O(10⁴) 
+    - never observed anti-tau (SHiP will complete the standard model)
+- The opportunity 
+    - 2 infinites: study infinitely big by looking at infinitely small in the lab
+
+
+
+
+
+
+
+
+
 # SHiP – Searching for the Hidden Universe
 _2-minute video script_
 ### Scene 1 – The hook: Something is missing

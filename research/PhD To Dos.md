@@ -55,7 +55,7 @@ Ask about uncertainties, look at coordinates of the plots
 	- [ ] Mögliche weitere Förderung: FAZIT-STIFTUNG - wirtschaftlich hilfsbedürftige Promovierende - https://www.fazit-stiftung.de/foerderungen/reisekostenzuschuss-promotion
 	- [ ] Frauenförderung 
 	- [ ] HUG https://www.hug-berlin.de
-		- [ ] Sollten wir uns gemeinsam bewerben oder einzeln
+		- [x] Sollten wir uns gemeinsam bewerben oder einzeln
 -  Wir brauchen Social Media/Redit/
 	- Die CERN-Kommunikationsabteilung dabei helfen, die physikalischen Hintergründe, die Entwicklungen, Meilensteine usw. Ihres Experiments zu vermitteln.
 	- Anfang 2027 ein Treffen mit unseren Kollegen aus dem Bereich Social Media und einigen Ihrer Kollegen organisieren. 
