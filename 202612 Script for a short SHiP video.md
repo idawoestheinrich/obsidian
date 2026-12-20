@@ -11,8 +11,9 @@ tau/antitau treatement
 What makes SHiP special (intensity, long decay volume...)
 
 ### Skript 
-Everything around us is made of matter particles, people, trees, this town and also all the stars you see if you look up in the sky.
-Yet, if our understanding of fundamental physics were correct, there would not be a single star and 
+Everything around us is made of particles, people, trees, this town and also all the stars you see if you look up in the sky.
+Yet, if our understanding of fundamental physics were correct, there would not be a single star - we would most probably not exists.
+When Matter is produced - 
 
 
 Something is missing from our understanding of physics, something incredibly important but also incredibly faint. It is in fact so rare that it would be like looking at every grain of sand in the world, on every single beach or in every desert or elsewhere, trying to find the single, special grain of sand, the grain which explains why there is something and not nothing.
