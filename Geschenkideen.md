@@ -1,7 +1,7 @@
 Für mich 
 - Platten 
 - Tassen 
-- 
+
 
 
 Erdmute: 
@@ -10,4 +10,9 @@ Erdmute:
 - Kerzen Häuser
 Juli:
 - Kaffee Bohnen 
+
+
+Anne:
+- Eierlikör 
+- Wein 
 - 
